@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>سوق الطحالب algae.market</title>
+<meta name="claude:search" content="Arabic and English online marketplace for algae products in Egypt. Visitors pick an algae type and pack size, see the price and send the order to the vendor on WhatsApp. White, teal, green and amber with microscope photos; a product catalogue and vendor directory.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="اشترِ بودرة الكلوريلا والكلوروجونيوم في مصر. اختر الكمية واعرف السعر وأرسل طلبك للمورد على واتساب.">
+<link rel="canonical" href="https://algae-market.com/">
+<meta property="og:title" content="algae.market | سوق الطحالب">
+<meta property="og:description" content="اختر النوع والكمية وأرسل طلبك للمورد على واتساب.">
+<meta property="og:image" content="https://algae-market.com/assets/chlorella.webp">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Rubik:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:light;--teal:#0F5A5C;--deep:#0A3F41;--green:#2B9A4B;--amber:#FBB817;--sky:#5BC0EB;--ink:#1D2B2B;--gray:#5F6B6B;--tile:#EDF6F0;--line:#d5e3da}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.65 Rubik,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+[dir=rtl] body,body[dir=rtl]{font-family:"IBM Plex Sans Arabic",Rubik,system-ui,sans-serif}
+img{max-width:100%;display:block}a{color:var(--teal)}
+h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5vw,56px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:21px}
+[dir=rtl] h1,[dir=rtl] h2{line-height:1.35}
+p{margin:0;max-width:64ch}
+.w{max-width:1200px;margin-inline:auto;padding-inline:20px}
+section{padding-block:clamp(52px,7vw,96px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:10px 22px;border-radius:12px;border:2px solid transparent;font:600 17px/1.2 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.a{background:var(--amber);color:var(--ink)}.a:hover{background:#ffc93f}.t{background:var(--teal);color:#fff}.t:hover{background:var(--deep)}.o{border-color:currentColor;background:none;color:var(--teal)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:8px 26px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;font:700 21px Rubik,sans-serif;color:var(--ink);text-decoration:none;margin-inline-end:auto}.brand img{width:40px;height:40px}
+nav{display:flex;gap:24px}nav a{color:var(--ink);text-decoration:none;font-weight:500;padding-block:10px}nav a:hover{color:var(--green)}
+.lang{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:500 16px Rubik,"IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.wa{width:21px;height:21px;fill:currentColor;flex:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.brand small{display:block;font:500 14px Rubik,"IBM Plex Sans Arabic",sans-serif;color:var(--gray)}.brand span{line-height:1.2}
+.top{background:var(--teal);color:#fff;padding-block:clamp(34px,4.5vw,60px) 150px}
+.top p{font-size:19px;margin-top:12px;color:#dcebe6}
+.shop{padding-top:0;margin-top:-110px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card>img,.ph{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--tile)}
+.in{padding:24px;display:flex;flex-direction:column;gap:16px;flex:1}
+.in h2{font-size:30px}.meta{color:var(--gray);font-size:16px}
+.sizes{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}.sizes legend{font-weight:500;margin-bottom:8px;padding:0}
+.sizes button{min-height:48px;padding:0 18px;border-radius:10px;border:1px solid #9db3a6;background:#fff;font:500 17px inherit;font-family:inherit;color:var(--ink);cursor:pointer}
+.sizes button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.price{font-size:40px;font-weight:700;line-height:1.2}.price small{font-size:16px;font-weight:400;color:var(--gray);display:block;line-height:1.6}
+.act{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:auto}
+details{border-top:1px solid var(--line);padding-top:14px}summary{cursor:pointer;font-weight:600;min-height:32px}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}dl div{background:var(--tile);border-radius:10px;padding:10px 12px}dt{font-size:15px;color:var(--gray)}dd{margin:0;font:600 19px Rubik}
+.warn{background:var(--amber);font-weight:600;border-radius:8px;padding:6px 12px;font-size:16px;align-self:start}
+.how{background:var(--tile)}.how ol{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.how li{border-top:4px solid var(--green);padding-top:16px}.how p{color:var(--gray);margin-top:6px}
+.vend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:26px;margin-top:28px}
+.v{display:flex;gap:18px;align-items:center;border:1px solid var(--line);border-radius:18px;padding:22px}.v img,.v .ini{width:72px;height:72px;flex:none}.v .ini{border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:30px;font-weight:700}
+.v p{color:var(--gray);font-size:16px}
+.join{background:var(--teal);color:#fff;border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px;align-items:start}
+footer{background:var(--deep);color:#dcebe6;padding-block:30px}footer a{color:#fff}footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+@media(max-width:700px){.how ol{grid-template-columns:minmax(0,1fr)}header .w{gap:8px 14px}nav{display:none}.act{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="brand" href="#top"><img src="assets/logo.svg" alt=""><span><span dir="ltr">algae.market</span><small data-t="by">من إي كيوبد</small></span></a>
+<nav><a href="#shop" data-t="n1">المنتجات</a><a href="#how" data-t="n2">كيف تطلب</a><a href="#vendors" data-t="n3">الموردون</a></nav>
+<button class="lang" id="lang" type="button" lang="en">English</button></div></header>
+<main id="top">
+<section class="top"><div class="w"><h1 data-t="h1">سوق الطحالب في مصر</h1><p data-t="hs">اختر النوع والكمية، ثم أرسل طلبك للمورد على واتساب.</p></div></section>
+<section class="shop" id="shop" style="scroll-margin-top:60px"><div class="w"><div class="cards" id="cards"></div></div></section>
+<section class="how" id="how"><div class="w"><h2 data-t="wh">كيف تطلب</h2><ol><li><h3 data-t="w1">اختر الكمية</h3><p data-t="w1p">السعر يتغير أمامك مع كل عبوة.</p></li><li><h3 data-t="w2">أرسل الطلب</h3><p data-t="w2p">يفتح واتساب ورسالة الطلب مكتوبة جاهزة.</p></li><li><h3 data-t="w3">اتفق مع المورد</h3><p data-t="w3p">المورد يؤكد معك مصاريف الشحن والدفع والتسليم.</p></li></ol></div></section>
+<section id="vendors"><div class="w"><h2 data-t="vh">الموردون</h2><div class="vend" id="vend"></div></div></section>
+</main>
+<footer><div class="w"><span data-t="ft">algae.market دليل لموردي الطحالب. الطلب والدفع يتمان مع المورد مباشرة.</span><span><a href="https://e3cubed.com" data-t="ab">عن إي كيوبد</a> · <a href="admin.html" data-t="ad">المشرف</a></span></div></footer>
+<script>
+{
+// Public read-only list. The snapshot below is shown first and if the database can't be reached.
+const DB='https://xurabhlobkoagwnqnyey.supabase.co/rest/v1/products?select=*',KEY='sb_publishable_DF0ICPjgpjzBZozw9syGiQ_SKwnxxJd',SITE='201070185284';
+const b={vendor:'ممثل ايكيوبد',company:'ايكيوبد',phone:'01070185284',origin:'مصر',category:'بودرة',price_currency:'EGP',price_note:'زائد مصاريف الشحن'};
+const mk=(name,image,a,n,u)=>({...b,name,image,price_amount:a,price_per_amount:n,price_per_unit:u});
+let rows=[['كلوريلا','assets/chlorella.webp'],['كلوروجونيوم','assets/chlorogonium.webp']].flatMap(([n,i])=>[mk(n,i,150,50,'g'),mk(n,i,250,100,'g'),mk(n,i,2000,1,'kg')]);
+const EN={by:'by ECUBED',n1:'Products',n2:'How to order',n3:'Vendors',h1:'Egypt’s algae market',hs:'Pick a type and a pack size, then send your order to the vendor on WhatsApp.',wh:'How to order',w1:'Pick a size',w1p:'The price updates with each pack.',w2:'Send the order',w2p:'WhatsApp opens with your order already written.',w3:'Agree with the vendor',w3p:'The vendor confirms shipping cost, payment and delivery with you.',vh:'Vendors',ft:'algae.market is a directory of algae vendors. You order from and pay the vendor directly.',ab:'About ECUBED',ad:'Admin'};
+const W={size:['الكمية','Pack size'],order:['اطلب على واتساب','Order on WhatsApp'],call:['اتصل','Call'],comp:['التحليل التركيبي','Composition'],warn:['غير مخصص للاستهلاك البشري','Not for human consumption'],from:['من','from'],prod:['منتجات','products'],site:['موقع الشركة','Company website'],jh:['تبيع منتجات طحالب؟','Do you sell algae products?'],jp:['أضف شركتك ومنتجاتك إلى السوق.','List your company and products here.'],jb:['راسلنا لإضافة شركتك','Message us to be listed'],per:['ما يعادل','equals'],p100:['لكل 100 جم','per 100 g'],hello:['مرحبًا، أريد طلب','Hello, I would like to order'],join:['مرحبًا، أريد إضافة شركتي إلى algae.market','Hello, I would like to list my company on algae.market']};
+const U={g:['جم','g'],kg:['كجم','kg'],L:['لتر','L'],ml:['مل','ml'],capsule:['كبسولة','capsules'],tablet:['قرص','tablets']},C={EGP:['ج.م','EGP'],USD:['$','$'],EUR:['€','€']};
+const NAMES={'كلوريلا':'Chlorella','كلوروجونيوم':'Chlorogonium','بودرة':'Powder','مصر':'Egypt','إي كيوبد':'ECUBED','زائد مصاريف الشحن':'plus shipping'};
+const COMP=[['بروتين','Protein',52.4],['دهون','Fats',6.4],['رطوبة','Moisture',5.32],['رماد','Ash',5.99],['نشا','Starch',4.54],['ألياف','Fiber',.53]];
+const $=i=>document.getElementById(i),els=[...document.querySelectorAll('[data-t]')],AR={};els.forEach(e=>AR[e.dataset.t]=e.textContent);
+const x=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+let l=0;const w=k=>W[k][l],nm=s=>l?NAMES[s]||s:s;
+const clean=s=>String(s??'').trim(),comp=s=>/^(ايكيوبد|ايكيوب|ecubed|إي كيوبد)$/i.test(clean(s))?'إي كيوبد':clean(s)||'—';
+const tel=p=>{let d=clean(p).replace(/[^\d+]/g,'').replace(/^\+|^00/,'');return d.startsWith('0')?'20'+d.slice(1):d};
+const pic=u=>/^(https:\/\/|assets\/)/.test(clean(u))?clean(u):'';
+const num=n=>Number(n).toLocaleString('en-US'),money=(a,c)=>num(a)+' '+(C[c]?C[c][l]:x(c));
+const grams=o=>o.unit==='kg'?o.n*1000:o.unit==='g'?o.n:0;
+const pick={};
+const groups=()=>{const m=new Map;for(const r of rows){const name=clean(r.name),co=comp(r.company);if(!name||!r.price_amount)continue;const k=name+'|'+co;if(!m.has(k))m.set(k,{k,name,co,cat:clean(r.category).replace(/بودره/,'بودرة'),origin:clean(r.origin),tel:tel(r.phone),img:pic(r.image),o:[]});m.get(k).o.push({p:+r.price_amount,cur:r.price_currency,n:+r.price_per_amount||0,unit:r.price_per_unit,note:clean(r.price_note)})}
+for(const g of m.values())g.o.sort((a,b)=>a.p-b.p);return[...m.values()]};
+const size=o=>o.n?num(o.n)+' '+(U[o.unit]?U[o.unit][l]:x(o.unit)):'1';
+const draw=()=>{const G=groups();
+$('cards').innerHTML=G.map((g,i)=>{const s=Math.min(pick[g.k]??0,g.o.length-1),o=g.o[s],gr=grams(o),chl=g.name==='كلوريلا'&&g.co==='إي كيوبد';
+const eq=gr&&gr!==100?`${w('per')} ${money(Math.round(o.p/gr*1000)/10,o.cur)} ${w('p100')}`:'';
+const text=`${w('hello')}: ${nm(g.name)}, ${size(o)}, ${money(o.p,o.cur)}`;
+return `<article class="card">${g.img?`<img src="${x(g.img)}" alt="${x(nm(g.name))}" referrerpolicy="no-referrer">`:'<div class="ph"></div>'}<div class="in"><div><h2>${x(nm(g.name))}</h2><div class="meta">${x([nm(g.cat),nm(g.co),nm(g.origin)].filter(Boolean).join(l?', ':'، '))}</div></div>
+<fieldset class="sizes"><legend>${w('size')}</legend>${g.o.map((q,j)=>`<button type="button" data-g="${i}" data-s="${j}" aria-pressed="${j===s}">${size(q)}</button>`).join('')}</fieldset>
+<div class="price" aria-live="polite">${money(o.p,o.cur)}<small>${[x(nm(o.note)),eq].filter(Boolean).join(l?', ':'، ')||'&nbsp;'}</small></div>
+${chl?`<span class="warn">${w('warn')}</span>`:''}
+<div class="act"><a class="btn a" target="_blank" rel="noopener" href="https://wa.me/${g.tel}?text=${encodeURIComponent(text)}"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.700.800-.9 1.500-.9 2.300.1 1 .5 2 1.200 2.900a11 11 0 0 0 4.500 4c1.600.6 2.200.7 3 .6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.8-.2Z"/></svg>${w('order')}</a><a class="btn o" href="tel:+${g.tel}">${w('call')}</a></div>
+${chl?`<details><summary>${w('comp')}</summary><dl>${COMP.map(c=>`<div><dt>${c[l]}</dt><dd dir="ltr" style="text-align:start">${c[2]}%</dd></div>`).join('')}</dl></details>`:''}</div></article>`}).join('');
+const V=new Map;G.forEach(g=>{if(!V.has(g.co))V.set(g.co,{...g,c:0});V.get(g.co).c++});
+$('vend').innerHTML=[...V.values()].map(v=>{const e=v.co==='إي كيوبد';return `<div class="v">${e?'<img src="assets/logo.svg" alt="">':`<span class="ini">${x(v.co[0])}</span>`}<div><h3>${x(nm(v.co))}</h3><p>${x(nm(v.origin))}, <span dir="ltr">+${x(v.tel)}</span></p>${e?`<a href="https://e3cubed.com">${w('site')}</a>`:''}</div></div>`}).join('')+`<div class="join"><h3>${w('jh')}</h3><p>${w('jp')}</p><a class="btn a" target="_blank" rel="noopener" href="https://wa.me/${SITE}?text=${encodeURIComponent(w('join'))}"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.700.800-.9 1.500-.9 2.300.1 1 .5 2 1.200 2.900a11 11 0 0 0 4.500 4c1.600.6 2.200.7 3 .6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.8-.2Z"/></svg>${w('jb')}</a></div>`;
+$('cards')._g=G};
+const show=()=>{const h=document.documentElement;h.lang=l?'en':'ar';h.dir=l?'ltr':'rtl';els.forEach(e=>e.textContent=(l?EN:AR)[e.dataset.t]);$('lang').textContent=l?'العربية':'English';$('lang').lang=l?'ar':'en';draw()};
+try{l=localStorage.getItem('algae.market.lang')==='en'?1:0}catch(e){}
+show();
+$('cards').onclick=e=>{const t=e.target.closest('button[data-g]');if(!t)return;const{g,s}=t.dataset;pick[$('cards')._g[g].k]=+s;draw();document.querySelector(`[data-g="${g}"][data-s="${s}"]`).focus()};
+$('lang').onclick=()=>{l=1-l;try{localStorage.setItem('algae.market.lang',l?'en':'ar')}catch(e){}show()};
+fetch(DB,{headers:{apikey:KEY}}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(Array.isArray(d)&&d.length){rows=d;draw()}}).catch(()=>{});
+}
+</script>
+</body>
+</html>
