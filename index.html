@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>سوق الطحالب algae.market</title>
-<meta name="claude:search" content="Arabic and English online marketplace for algae products in Egypt. Visitors pick an algae type and pack size, see the price and send the order to the vendor on WhatsApp. White, teal, green and amber with microscope photos; a product catalogue and vendor directory.">
+<meta name="claude:search" content="Arabic and English online marketplace for algae products in Egypt. Visitors pick an algae type and pack size, see the price and send the order to the vendor on WhatsApp. Black page with rising algae cells, white text and amber buttons, with microscope photos; a product catalogue and vendor directory.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="اشترِ بودرة الكلوريلا والكلوروجونيوم في مصر. اختر الكمية واعرف السعر وأرسل طلبك للمورد على واتساب.">
 <link rel="canonical" href="https://algae-market.com/">
@@ -60,9 +60,28 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12p
 .join{background:var(--teal);color:#fff;border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px;align-items:start}
 footer{background:var(--deep);color:#dcebe6;padding-block:30px}footer a{color:#fff}footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 @media(max-width:700px){.how ol{grid-template-columns:minmax(0,1fr)}header .w{gap:8px 14px}nav{display:none}.act{grid-template-columns:minmax(0,1fr)}}
+:root{color-scheme:dark;--mist:#cfe3da;--card:#0c1110;--edge:#ffffff30}
+body{background:#000;color:#fff}
+#cells{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;pointer-events:none;z-index:0;transition:opacity .6s}#cells.dim{opacity:.6}
+main,footer{position:relative;z-index:1}
+h1,h2{font-weight:600}[dir=ltr] h1,[dir=ltr] h2{font-weight:500;letter-spacing:-.015em}h2{font-size:clamp(32px,4.6vw,58px)}
+header{background:#000;border:0}.brand,nav a{color:#fff}nav a:hover{color:var(--amber)}.brand small{color:var(--mist)}.brand img{background:#fff;border-radius:50%;padding:4px}
+.lang{background:none;border-color:#ffffff88;color:#fff;border-radius:99px;padding-inline:18px}
+.btn{border-radius:99px}.o{color:#fff}
+.top{background:none;text-align:center;padding-block:clamp(44px,8vh,96px) clamp(36px,6vh,64px)}.top h1{font-size:clamp(38px,6.4vw,82px)}.top p{margin:16px auto 0;font-size:20px;color:var(--mist)}
+.shop{margin-top:0}
+.card{background:var(--card);border-color:var(--edge);border-radius:26px}.card>img,.ph{background:#111}
+.in h2{font-size:32px}.meta,.price small,dt,.how p,.v p{color:var(--mist)}
+.sizes button{background:none;border-color:#ffffff80;color:#fff;border-radius:99px;padding-inline:20px}.sizes button:hover{border-color:#fff}
+.sizes button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#06231F}
+.price{font-weight:600}details{border-color:var(--edge)}dl div{background:#ffffff14}.warn{border-radius:99px;padding-inline:16px;color:var(--ink)}
+.how{background:none}.how li{border-top:2px solid var(--sky)}.how li:nth-child(2){border-color:#fff}.how li:nth-child(3){border-color:var(--amber)}
+.v,.join{background:var(--card);border:1px solid var(--edge);border-radius:26px;padding:26px}.v img{background:#fff;border-radius:50%;padding:7px}.v a{color:var(--sky);display:inline-block;padding-block:6px}.join p{color:var(--mist)}
+footer{background:none;border-top:1px solid #ffffff2e;color:var(--mist)}
 </style>
 </head>
 <body>
+<canvas id="cells" aria-hidden="true"></canvas>
 <header><div class="w"><a class="brand" href="#top"><img src="assets/logo.svg" alt=""><span><span dir="ltr">algae.market</span><small data-t="by">من إي كيوبد</small></span></a>
 <nav><a href="#shop" data-t="n1">المنتجات</a><a href="#how" data-t="n2">كيف تطلب</a><a href="#vendors" data-t="n3">الموردون</a></nav>
 <button class="lang" id="lang" type="button" lang="en">English</button></div></header>
@@ -116,6 +135,29 @@ show();
 $('cards').onclick=e=>{const t=e.target.closest('button[data-g]');if(!t)return;const{g,s}=t.dataset;pick[$('cards')._g[g].k]=+s;draw();document.querySelector(`[data-g="${g}"][data-s="${s}"]`).focus()};
 $('lang').onclick=()=>{l=1-l;try{localStorage.setItem('algae.market.lang',l?'en':'ar')}catch(e){}show()};
 fetch(DB,{headers:{apikey:KEY}}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(Array.isArray(d)&&d.length){rows=d;draw()}}).catch(()=>{});
+}
+{
+const bg=document.getElementById('cells'),f=()=>bg.classList.toggle('dim',scrollY>innerHeight*.5);addEventListener('scroll',f,{passive:true});f();
+// Algae background: every movement below repeats exactly after LOOP seconds, so there is no visible start or end.
+const c=document.getElementById('cells'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const LOOP=48,TAU=Math.PI*2,TILE=64,atlas=new Image();let W=0,H=0,D=1,A=[],P=[],run=false,seed=11,rays;
+const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647},int=(a,b)=>Math.round(a+rnd()*(b-a));
+// size in px on screen (1.5 to 3 mm is about 6 to 11 px); f = focus row in the atlas, 0 is sharp
+const LAYERS=[{n:.40,s:[4,6.5],f:2,v:[55,80],a:.42},{n:.24,s:[5.5,8],f:1,v:[80,115],a:.7},{n:.28,s:[6.5,11.5],f:0,v:[115,170],a:1},{n:.08,s:[15,24],f:3,v:[190,250],a:.42}];
+const make=()=>{seed=11;A=[];P=[];const n=Math.min(460,Math.round(W*H/3300));
+for(const l of LAYERS)for(let i=0;i<n*l.n;i++){let u=rnd();if(Math.abs(u-.5)<.24&&rnd()<.6)u=rnd();const s=l.s[0]+rnd()*(l.s[1]-l.s[0]),L=H+80,v=l.v[0]+rnd()*(l.v[1]-l.v[0]);
+A.push({u,s,f:l.f,a:l.a*(.75+.25*rnd()),k:int(0,15),n:Math.max(1,Math.round(LOOP*v/L)),p:rnd(),m:int(2,5),q:rnd()*TAU,w:5+rnd()*15,m2:int(9,16),q2:rnd()*TAU,b:int(38,70),q3:rnd()*TAU,r:rnd()*TAU,dr:(rnd()-.5)*1.4})}
+for(let i=0;i<n*.7;i++)P.push({u:rnd(),p:rnd(),n:int(2,5),q:rnd()*TAU,m:int(2,6),s:.5+rnd()*.8,a:.1+rnd()*.25})};
+const light=()=>{rays=document.createElement('canvas');rays.width=320;rays.height=200;const q=rays.getContext('2d');q.filter='blur(9px)';for(const[a,w,o]of[[40,26,.16],[95,12,.12],[150,40,.13],[225,18,.15],[275,30,.09]]){const g=q.createLinearGradient(0,0,0,190);g.addColorStop(0,`rgba(190,255,240,${o})`);g.addColorStop(1,'rgba(120,230,215,0)');q.fillStyle=g;q.beginPath();q.moveTo(a,-20);q.lineTo(a+w,-20);q.lineTo(a+w*2.4-60,210);q.lineTo(a-70,210);q.fill()}};
+const draw=t=>{const w=t/LOOP*TAU,L=H+80;x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);x.imageSmoothingQuality='high';
+x.globalAlpha=.22+.08*Math.sin(w*3);x.drawImage(rays,Math.sin(w*2)*c.width*.03-c.width*.05,0,c.width*1.1,c.height);
+x.fillStyle='#c9fff0';for(const p of P){const y=(1-(p.p+p.n*t/LOOP)%1)*L-40;x.globalAlpha=p.a;x.beginPath();x.arc((p.u*W+Math.sin(w*p.m+p.q)*14)*D,y*D,p.s*D,0,TAU);x.fill()}
+for(const p of A){const y=(1-(p.p+p.n*t/LOOP)%1)*L-40+Math.sin(w*p.m2+p.q2)*7+Math.sin(w*p.b+p.q3)*.7,X=p.u*W+Math.sin(w*p.m+p.q)*p.w+Math.sin(w*p.m2+p.q)*3+Math.cos(w*p.b+p.q2)*.8,r=p.r+Math.sin(w*p.m+p.q3)*p.dr,z=p.s*1.52*(1+.05*Math.sin(w*p.m2+p.q3))*D,C=Math.cos(r)*z/TILE,S=Math.sin(r)*z/TILE;
+x.globalAlpha=p.a;x.setTransform(C,S,-S,C,X*D,y*D);x.drawImage(atlas,p.k*TILE,p.f*TILE,TILE,TILE,-TILE/2,-TILE/2,TILE,TILE)}};
+const size=()=>{const w=c.clientWidth,h=c.clientHeight;if(w===W&&Math.abs(h-H)<120&&A.length)return;W=w;H=h;D=Math.min(devicePixelRatio||1,2,2800/W);c.width=W*D;c.height=H*D;make();draw(performance.now()/1000%LOOP)};
+const tick=()=>{if(!run)return;draw(performance.now()/1000%LOOP);requestAnimationFrame(tick)};
+atlas.onload=()=>{light();size();addEventListener('resize',size);if(!still)new IntersectionObserver(e=>{const r=e[e.length-1].isIntersecting;if(r&&!run){run=true;tick()}else run=r}).observe(c)};
+atlas.src='assets/cells.webp';
 }
 </script>
 </body>
