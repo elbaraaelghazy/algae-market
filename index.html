@@ -5,7 +5,7 @@
 <title>سوق الطحالب algae.market</title>
 <meta name="claude:search" content="Arabic and English online marketplace for algae products in Egypt. Visitors pick an algae type and pack size, see the price and send the order to the vendor on WhatsApp. Black page with rising algae cells, white text and amber buttons, with microscope photos; a product catalogue and vendor directory.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="اشترِ بودرة الكلوريلا والكلوروجونيوم في مصر. اختر الكمية واعرف السعر وأرسل طلبك للمورد على واتساب.">
+<meta name="description" content="اشترِ بودرة الكلوريلا في مصر. اختر الكمية واعرف السعر وأرسل طلبك للمورد على واتساب.">
 <link rel="canonical" href="https://algae-market.com/">
 <meta property="og:title" content="algae.market | سوق الطحالب">
 <meta property="og:description" content="اختر النوع والكمية وأرسل طلبك للمورد على واتساب.">
@@ -24,7 +24,7 @@ h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5vw
 p{margin:0;max-width:64ch}
 .w{max-width:1200px;margin-inline:auto;padding-inline:20px}
 section{padding-block:clamp(52px,7vw,96px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:10px 22px;border-radius:12px;border:2px solid transparent;font:600 17px/1.2 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:10px 22px;border-radius:12px;border:2px solid transparent;font-weight:600;font-size:17px;line-height:1.2;font-family:inherit;text-decoration:none;cursor:pointer}
 .a{background:var(--amber);color:var(--ink)}.a:hover{background:#ffc93f}.t{background:var(--teal);color:#fff}.t:hover{background:var(--deep)}.o{border-color:currentColor;background:none;color:var(--teal)}
 :focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}
@@ -39,13 +39,13 @@ nav{display:flex;gap:24px}nav a{color:var(--ink);text-decoration:none;font-weigh
 .top{background:var(--teal);color:#fff;padding-block:clamp(34px,4.5vw,60px) 150px}
 .top p{font-size:19px;margin-top:12px;color:#dcebe6}
 .shop{padding-top:0;margin-top:-110px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px}.card:only-child{width:100%;max-width:1000px;margin-inline:auto}@media(min-width:800px){.card:only-child{flex-direction:row}.card:only-child>img,.card:only-child>.ph{width:46%;aspect-ratio:auto}}
 .card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .card>img,.ph{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--tile)}
 .in{padding:24px;display:flex;flex-direction:column;gap:16px;flex:1}
 .in h2{font-size:30px}.meta{color:var(--gray);font-size:16px}
 .sizes{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}.sizes legend{font-weight:500;margin-bottom:8px;padding:0}
-.sizes button{min-height:48px;padding:0 18px;border-radius:10px;border:1px solid #9db3a6;background:#fff;font:500 17px inherit;font-family:inherit;color:var(--ink);cursor:pointer}
+.sizes button{min-height:48px;padding:0 18px;border-radius:10px;border:1px solid #9db3a6;background:#fff;font-weight:500;font-size:17px;font-family:inherit;color:var(--ink);cursor:pointer}
 .sizes button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
 .price{font-size:40px;font-weight:700;line-height:1.2}.price small{font-size:16px;font-weight:400;color:var(--gray);display:block;line-height:1.6}
 .act{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:auto}
@@ -75,6 +75,7 @@ header{background:#000;border:0}.brand,nav a{color:#fff}nav a:hover{color:var(--
 .sizes button{background:none;border-color:#ffffff80;color:#fff;border-radius:99px;padding-inline:20px}.sizes button:hover{border-color:#fff}
 .sizes button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#06231F}
 .price{font-weight:600}details{border-color:var(--edge)}dl div{background:#ffffff14}.warn{border-radius:99px;padding-inline:16px;color:var(--ink)}
+.docs{display:flex;flex-wrap:wrap;gap:4px 24px}.docs a{color:var(--sky);padding-block:8px}
 .how{background:none}.how li{border-top:2px solid var(--sky)}.how li:nth-child(2){border-color:#fff}.how li:nth-child(3){border-color:var(--amber)}
 .v,.join{background:var(--card);border:1px solid var(--edge);border-radius:26px;padding:26px}.v img{background:#fff;border-radius:50%;padding:7px}.v a{color:var(--sky);display:inline-block;padding-block:6px}.join p{color:var(--mist)}
 footer{background:none;border-top:1px solid #ffffff2e;color:var(--mist)}
@@ -91,16 +92,16 @@ footer{background:none;border-top:1px solid #ffffff2e;color:var(--mist)}
 <section class="how" id="how"><div class="w"><h2 data-t="wh">كيف تطلب</h2><ol><li><h3 data-t="w1">اختر الكمية</h3><p data-t="w1p">السعر يتغير أمامك مع كل عبوة.</p></li><li><h3 data-t="w2">أرسل الطلب</h3><p data-t="w2p">يفتح واتساب ورسالة الطلب مكتوبة جاهزة.</p></li><li><h3 data-t="w3">اتفق مع المورد</h3><p data-t="w3p">المورد يؤكد معك مصاريف الشحن والدفع والتسليم.</p></li></ol></div></section>
 <section id="vendors"><div class="w"><h2 data-t="vh">الموردون</h2><div class="vend" id="vend"></div></div></section>
 </main>
-<footer><div class="w"><span data-t="ft">algae.market دليل لموردي الطحالب. الطلب والدفع يتمان مع المورد مباشرة.</span><span><a href="https://e3cubed.com" data-t="ab">عن إي كيوبد</a> · <a href="admin.html" data-t="ad">المشرف</a></span></div></footer>
+<footer><div class="w"><span data-t="ft">algae.market دليل لموردي الطحالب. الطلب والدفع يتمان مع المورد مباشرة.</span><span><a href="https://e3cubed.com" data-t="ab">عن إي كيوبد</a></span></div></footer>
 <script>
 {
 // Public read-only list. The snapshot below is shown first and if the database can't be reached.
 const DB='https://xurabhlobkoagwnqnyey.supabase.co/rest/v1/products?select=*',KEY='sb_publishable_DF0ICPjgpjzBZozw9syGiQ_SKwnxxJd',SITE='201070185284';
 const b={vendor:'ممثل ايكيوبد',company:'ايكيوبد',phone:'01070185284',origin:'مصر',category:'بودرة',price_currency:'EGP',price_note:'زائد مصاريف الشحن'};
 const mk=(name,image,a,n,u)=>({...b,name,image,price_amount:a,price_per_amount:n,price_per_unit:u});
-let rows=[['كلوريلا','assets/chlorella.webp'],['كلوروجونيوم','assets/chlorogonium.webp']].flatMap(([n,i])=>[mk(n,i,150,50,'g'),mk(n,i,250,100,'g'),mk(n,i,2000,1,'kg')]);
-const EN={by:'by ECUBED',n1:'Products',n2:'How to order',n3:'Vendors',h1:'Egypt’s algae market',hs:'Pick a type and a pack size, then send your order to the vendor on WhatsApp.',wh:'How to order',w1:'Pick a size',w1p:'The price updates with each pack.',w2:'Send the order',w2p:'WhatsApp opens with your order already written.',w3:'Agree with the vendor',w3p:'The vendor confirms shipping cost, payment and delivery with you.',vh:'Vendors',ft:'algae.market is a directory of algae vendors. You order from and pay the vendor directly.',ab:'About ECUBED',ad:'Admin'};
-const W={size:['الكمية','Pack size'],order:['اطلب على واتساب','Order on WhatsApp'],call:['اتصل','Call'],comp:['التحليل التركيبي','Composition'],warn:['غير مخصص للاستهلاك البشري','Not for human consumption'],from:['من','from'],prod:['منتجات','products'],site:['موقع الشركة','Company website'],jh:['تبيع منتجات طحالب؟','Do you sell algae products?'],jp:['أضف شركتك ومنتجاتك إلى السوق.','List your company and products here.'],jb:['راسلنا لإضافة شركتك','Message us to be listed'],per:['ما يعادل','equals'],p100:['لكل 100 جم','per 100 g'],hello:['مرحبًا، أريد طلب','Hello, I would like to order'],join:['مرحبًا، أريد إضافة شركتي إلى algae.market','Hello, I would like to list my company on algae.market']};
+let rows=[['كلوريلا','assets/chlorella.webp']].flatMap(([n,i])=>[mk(n,i,150,50,'g'),mk(n,i,250,100,'g'),mk(n,i,2000,1,'kg')]);
+const EN={by:'by ECUBED',n1:'Products',n2:'How to order',n3:'Vendors',h1:'Egypt’s algae market',hs:'Pick a type and a pack size, then send your order to the vendor on WhatsApp.',wh:'How to order',w1:'Pick a size',w1p:'The price updates with each pack.',w2:'Send the order',w2p:'WhatsApp opens with your order already written.',w3:'Agree with the vendor',w3p:'The vendor confirms shipping cost, payment and delivery with you.',vh:'Vendors',ft:'algae.market is a directory of algae vendors. You order from and pay the vendor directly.',ab:'About ECUBED'};
+const W={bro:['نشرة المنتج (PDF)','Brochure (PDF, Arabic)'],lab:['ملصق العبوة (PDF)','Label (PDF, Arabic)'],size:['الكمية','Pack size'],order:['اطلب على واتساب','Order on WhatsApp'],call:['اتصل','Call'],comp:['التحليل التركيبي','Composition'],warn:['غير مخصص للاستهلاك البشري','Not for human consumption'],from:['من','from'],prod:['منتجات','products'],site:['موقع الشركة','Company website'],jh:['تبيع منتجات طحالب؟','Do you sell algae products?'],jp:['أضف شركتك ومنتجاتك إلى السوق.','List your company and products here.'],jb:['راسلنا لإضافة شركتك','Message us to be listed'],per:['ما يعادل','equals'],p100:['لكل 100 جم','per 100 g'],hello:['مرحبًا، أريد طلب','Hello, I would like to order'],join:['مرحبًا، أريد إضافة شركتي إلى algae.market','Hello, I would like to list my company on algae.market']};
 const U={g:['جم','g'],kg:['كجم','kg'],L:['لتر','L'],ml:['مل','ml'],capsule:['كبسولة','capsules'],tablet:['قرص','tablets']},C={EGP:['ج.م','EGP'],USD:['$','$'],EUR:['€','€']};
 const NAMES={'كلوريلا':'Chlorella','كلوروجونيوم':'Chlorogonium','بودرة':'Powder','مصر':'Egypt','إي كيوبد':'ECUBED','زائد مصاريف الشحن':'plus shipping'};
 const COMP=[['بروتين','Protein',52.4],['دهون','Fats',6.4],['رطوبة','Moisture',5.32],['رماد','Ash',5.99],['نشا','Starch',4.54],['ألياف','Fiber',.53]];
@@ -113,7 +114,7 @@ const pic=u=>/^(https:\/\/|assets\/)/.test(clean(u))?clean(u):'';
 const num=n=>Number(n).toLocaleString('en-US'),money=(a,c)=>num(a)+' '+(C[c]?C[c][l]:x(c));
 const grams=o=>o.unit==='kg'?o.n*1000:o.unit==='g'?o.n:0;
 const pick={};
-const groups=()=>{const m=new Map;for(const r of rows){const name=clean(r.name),co=comp(r.company);if(!name||!r.price_amount)continue;const k=name+'|'+co;if(!m.has(k))m.set(k,{k,name,co,cat:clean(r.category).replace(/بودره/,'بودرة'),origin:clean(r.origin),tel:tel(r.phone),img:pic(r.image),o:[]});m.get(k).o.push({p:+r.price_amount,cur:r.price_currency,n:+r.price_per_amount||0,unit:r.price_per_unit,note:clean(r.price_note)})}
+const groups=()=>{const m=new Map;for(const r of rows){const name=clean(r.name),co=comp(r.company);if(!name||!r.price_amount||r.hidden||(r.hidden===undefined&&name==='كلوروجونيوم'))continue;if(clean(r.name_en))NAMES[name]=clean(r.name_en);const k=name+'|'+co;if(!m.has(k))m.set(k,{k,name,co,cat:clean(r.category).replace(/بودره/,'بودرة'),origin:clean(r.origin),tel:tel(r.phone),img:pic(r.image),o:[]});m.get(k).o.push({p:+r.price_amount,cur:r.price_currency,n:+r.price_per_amount||0,unit:r.price_per_unit,note:clean(r.price_note)})}
 for(const g of m.values())g.o.sort((a,b)=>a.p-b.p);return[...m.values()]};
 const size=o=>o.n?num(o.n)+' '+(U[o.unit]?U[o.unit][l]:x(o.unit)):'1';
 const draw=()=>{const G=groups();
@@ -125,7 +126,7 @@ return `<article class="card">${g.img?`<img src="${x(g.img)}" alt="${x(nm(g.name
 <div class="price" aria-live="polite">${money(o.p,o.cur)}<small>${[x(nm(o.note)),eq].filter(Boolean).join(l?', ':'، ')||'&nbsp;'}</small></div>
 ${chl?`<span class="warn">${w('warn')}</span>`:''}
 <div class="act"><a class="btn a" target="_blank" rel="noopener" href="https://wa.me/${g.tel}?text=${encodeURIComponent(text)}"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.700.800-.9 1.500-.9 2.300.1 1 .5 2 1.200 2.900a11 11 0 0 0 4.500 4c1.600.6 2.200.7 3 .6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.8-.2Z"/></svg>${w('order')}</a><a class="btn o" href="tel:+${g.tel}">${w('call')}</a></div>
-${chl?`<details><summary>${w('comp')}</summary><dl>${COMP.map(c=>`<div><dt>${c[l]}</dt><dd dir="ltr" style="text-align:start">${c[2]}%</dd></div>`).join('')}</dl></details>`:''}</div></article>`}).join('');
+${chl?`<details><summary>${w('comp')}</summary><dl>${COMP.map(c=>`<div><dt>${c[l]}</dt><dd dir="ltr" style="text-align:start">${c[2]}%</dd></div>`).join('')}</dl></details><div class="docs"><a target="_blank" href="files/ecubed-chlorella-brochure-ar.pdf">${w('bro')}</a><a target="_blank" href="files/ecubed-chlorella-label-ar.pdf">${w('lab')}</a></div>`:''}</div></article>`}).join('');
 const V=new Map;G.forEach(g=>{if(!V.has(g.co))V.set(g.co,{...g,c:0});V.get(g.co).c++});
 $('vend').innerHTML=[...V.values()].map(v=>{const e=v.co==='إي كيوبد';return `<div class="v">${e?'<img src="assets/logo.svg" alt="">':`<span class="ini">${x(v.co[0])}</span>`}<div><h3>${x(nm(v.co))}</h3><p>${x(nm(v.origin))}, <span dir="ltr">+${x(v.tel)}</span></p>${e?`<a href="https://e3cubed.com">${w('site')}</a>`:''}</div></div>`}).join('')+`<div class="join"><h3>${w('jh')}</h3><p>${w('jp')}</p><a class="btn a" target="_blank" rel="noopener" href="https://wa.me/${SITE}?text=${encodeURIComponent(w('join'))}"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.700.800-.9 1.500-.9 2.300.1 1 .5 2 1.200 2.900a11 11 0 0 0 4.500 4c1.600.6 2.200.7 3 .6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.8-.2Z"/></svg>${w('jb')}</a></div>`;
 $('cards')._g=G};

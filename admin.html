@@ -1,813 +1,129 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
-<title>algae.market admin</title>
+<meta name="robots" content="noindex,nofollow">
+<title>My products</title>
+<meta name="claude:search" content="Private owner page for algae.market: sign in, then add, edit, hide or delete shop products with pictures, pack sizes and prices. Arabic and English, black ECUBED style.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Rubik:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:light;--teal:#0F5A5C;--deep:#0A3F41;--green:#2B9A4B;--amber:#FBB817;--sky:#5BC0EB;--ink:#1D2B2B;--gray:#5F6B6B;--tile:#EDF6F0;--line:#d5e3da}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.65 Rubik,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+[dir=rtl] body,body[dir=rtl]{font-family:"IBM Plex Sans Arabic",Rubik,system-ui,sans-serif}
+img{max-width:100%;display:block}a{color:var(--teal)}
+h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5vw,56px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:21px}
+[dir=rtl] h1,[dir=rtl] h2{line-height:1.35}
+p{margin:0;max-width:64ch}
+.w{max-width:1200px;margin-inline:auto;padding-inline:20px}
+section{padding-block:clamp(52px,7vw,96px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:10px 22px;border-radius:12px;border:2px solid transparent;font-weight:600;font-size:17px;line-height:1.2;font-family:inherit;text-decoration:none;cursor:pointer}
+.a{background:var(--amber);color:var(--ink)}.a:hover{background:#ffc93f}.t{background:var(--teal);color:#fff}.t:hover{background:var(--deep)}.o{border-color:currentColor;background:none;color:var(--teal)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:8px 26px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;font:700 21px Rubik,sans-serif;color:var(--ink);text-decoration:none;margin-inline-end:auto}.brand img{width:40px;height:40px}
+nav{display:flex;gap:24px}nav a{color:var(--ink);text-decoration:none;font-weight:500;padding-block:10px}nav a:hover{color:var(--green)}
+.lang{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:500 16px Rubik,"IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.wa{width:21px;height:21px;fill:currentColor;flex:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{color-scheme:dark;--mist:#cfe3da;--card:#0c1110;--edge:#ffffff30}
+[hidden]{display:none!important}
+body{background:#000;color:#fff}header{background:#000;border-color:var(--edge)}.brand{color:#fff}.brand img{background:#fff;border-radius:50%;padding:4px}
+h1{font-size:clamp(30px,4.4vw,46px)}h2{font-size:26px}h1,h2{font-weight:600}
+main{padding-block:36px 80px}.lang{background:none;border-color:#ffffff88;color:#fff;border-radius:99px;padding-inline:18px}
+.btn{border-radius:99px}.o{color:#fff}.s{min-height:44px;font-size:16px;padding:6px 18px;border-width:1px}.x{color:#ffb4a8}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}.bar h1{margin-inline-end:auto}
+.box{background:var(--card);border:1px solid var(--edge);border-radius:26px;padding:clamp(20px,3vw,34px)}
+#login{max-width:440px;margin:4vh auto 0}form{display:grid;gap:20px}label,.f{display:grid;gap:6px;font-weight:500}
+input,select{font-weight:400;font-size:17px;line-height:1.4;font-family:inherit;padding:12px 16px;min-height:50px;border:1px solid #ffffff70;border-radius:12px;width:100%;background:#000;color:#fff}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.hint{color:var(--mist);font-size:16px}
+#list{list-style:none;margin:0;padding:0;display:grid;gap:16px}#list li{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:20px;align-items:center;padding:16px}
+#list img,#list .ph{width:120px;height:96px;object-fit:cover;border-radius:14px;background:#1b2321}#list .off{opacity:.45}#list h2 small{font-weight:500;font-size:15px;font-family:inherit;background:#ffffff26;border-radius:99px;padding:3px 12px;margin-inline-start:10px;vertical-align:middle}
+.acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:end}
+.pic{display:flex;gap:18px;align-items:center}.pic img{width:150px;height:110px;object-fit:cover;border-radius:14px;background:#1b2321}.pic input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}.pic input:focus-visible+span{outline:3px solid var(--sky);outline-offset:3px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr) 50px;gap:10px;margin-bottom:10px}.row button{border:1px solid var(--edge);border-radius:12px;background:none;color:#ffb4a8;font-size:24px;cursor:pointer}
+fieldset{border:0;padding:0;margin:0}legend{padding:0;font-weight:500}fieldset .hint{margin:4px 0 12px}
+details{border-top:1px solid var(--edge);padding-top:14px}summary{cursor:pointer;font-weight:500;min-height:36px}details .two{margin-top:12px}
+#note{position:sticky;top:78px;z-index:5;border-radius:14px;padding:14px 20px;margin-bottom:20px;font-weight:500;background:#1E7F3E;color:#fff}#note.bad{background:#8f2a1c}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}#list li{grid-template-columns:84px minmax(0,1fr)}#list img,#list .ph{width:84px;height:76px}.acts{grid-column:1/-1;justify-content:start}.bar h1{width:100%}}
+</style>
 </head>
 <body>
-<x-dc>
-<helmet>
-<link rel="stylesheet" href="styles.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700;800&display=swap">
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<style>
-  html, body { margin:0; padding:0; }
-  html { font-size:130%; }
-  :root { --font-heading: "Caprasimo", "Lalezar", serif; --font-body: "Figtree", "Tajawal", sans-serif; }
-  [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] h5, [dir="rtl"] h6 { letter-spacing:0 !important; }
-  [dir="rtl"] .am-label-mono { letter-spacing:0; }
-  [dir="rtl"] .am-select { background-position: left 18px center; padding:12px 18px 12px 44px; }
-  * { box-sizing:border-box; }
-  .am-chip { border:1px solid var(--color-neutral-300); background:transparent; color:var(--color-text); padding:8px 16px; border-radius:999px; font-family:var(--font-body); font-size:17px; font-weight:600; cursor:pointer; }
-  .am-chip:hover { background:var(--color-accent-100); border-color:var(--color-accent-300); }
-  .am-chip[aria-pressed="true"] { background:var(--color-accent); color:var(--color-neutral-100); border-color:var(--color-accent); }
-  .am-nav-btn { background:transparent; border:1px solid transparent; padding:10px 20px; border-radius:999px; font-family:var(--font-heading); font-size:18px; color:var(--color-text); cursor:pointer; }
-  .am-nav-btn:hover { background:var(--color-accent-100); }
-  .am-nav-btn[aria-current="page"] { background:var(--color-text); color:var(--color-neutral-100); }
-  .am-blob { border-radius:999px; }
-  .am-imgph { position:relative; border-radius:var(--radius-md); overflow:hidden; aspect-ratio: 4 / 3; display:flex; align-items:flex-end; padding:14px; }
-  .am-imgph::before { content:""; position:absolute; inset:0; background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--tone,var(--color-accent-2)) 20%, transparent) 0 10px, color-mix(in srgb, var(--tone,var(--color-accent-2)) 8%, transparent) 10px 20px); }
-  .am-imgph > * { position:relative; }
-  .am-label-mono { font-family:var(--font-body); font-size:15px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-700); }
-  .am-input { background:var(--color-neutral-100); border:1px solid var(--color-neutral-300); border-radius:999px; padding:12px 18px; font-family:var(--font-body); font-size:20px; color:var(--color-text); outline:none; width:100%; }
-  .am-input:focus-visible { border-color:var(--color-accent); box-shadow:0 0 0 3px color-mix(in srgb, var(--color-accent) 22%, transparent); }
-  .am-textarea { background:var(--color-neutral-100); border:1px solid var(--color-neutral-300); border-radius:var(--radius-md); padding:14px 18px; font-family:var(--font-body); font-size:20px; color:var(--color-text); outline:none; width:100%; resize:vertical; min-height:96px; }
-  .am-textarea:focus-visible { border-color:var(--color-accent); box-shadow:0 0 0 3px color-mix(in srgb, var(--color-accent) 22%, transparent); }
-  .am-select { appearance:none; background:var(--color-neutral-100) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' fill='none' stroke='%23201e1d' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat right 18px center; border:1px solid var(--color-neutral-300); border-radius:999px; padding:12px 44px 12px 18px; font-family:var(--font-body); font-size:20px; color:var(--color-text); width:100%; }
-
-  /* Responsive — tablet */
-  @media (max-width: 960px) {
-    .am-container { padding-left:24px !important; padding-right:24px !important; }
-    .am-header-row { padding:16px 24px !important; }
-    .am-hero { padding:56px 24px 32px !important; }
-    .am-hero h1 { font-size:79px !important; }
-    .am-hero-blob-1 { display:none; }
-    .am-hero-blob-2 { display:none; }
-    .am-grid-3 { grid-template-columns:repeat(2, 1fr) !important; }
-    .am-detail-grid { grid-template-columns:1fr !important; }
-    .am-detail-title { font-size:59px !important; }
-    .am-stats { flex-wrap:wrap; gap:var(--space-4) !important; }
-    .am-form { grid-template-columns:1fr !important; }
-    .am-footer { flex-direction:column; gap:12px; text-align:center; }
-  }
-
-  /* Responsive — phone */
-  @media (max-width: 600px) {
-    .am-header-row { flex-direction:column; gap:12px; padding:14px 20px !important; }
-    .am-brand-text { font-size:29px !important; }
-    .am-nav-btn { padding:8px 14px; font-size:17px; }
-    .am-hero { padding:40px 20px 24px !important; }
-    .am-hero h1 { font-size:53px !important; line-height:1; }
-    .am-hero p { font-size:21px !important; }
-    .am-kicker { font-size:15px !important; }
-    .am-filters { padding:8px 20px 16px !important; }
-    .am-grid-3 { grid-template-columns:1fr !important; gap:var(--space-4) !important; }
-    .am-section { padding-left:20px !important; padding-right:20px !important; }
-    .am-card-actions { flex-direction:column; }
-    .am-admin { padding:40px 20px 80px !important; }
-    .am-admin-title { font-size:53px !important; }
-    .am-admin-actions { flex-direction:column; align-items:stretch !important; gap:12px; }
-    .am-detail { padding:24px 20px 80px !important; }
-    .am-detail-title { font-size:45px !important; }
-    .am-detail-stats { grid-template-columns:1fr !important; padding:var(--space-4) !important; }
-    .am-modal { padding:var(--space-6) !important; }
-    .am-modal h2 { font-size:35px !important; }
-    .am-modal-row { grid-template-columns:100px 1fr !important; }
-    .am-stat-num { font-size:37px !important; }
-    .am-hero-blob-1, .am-hero-blob-2 { display:none; }
-  }
-</style>
-</helmet>
-
-<div dir="{{ dir }}" lang="{{ lang }}" style="min-height:100vh; background:var(--color-bg); color:var(--color-text); font-family:var(--font-body);">
-
-  <header style="border-bottom:1px solid var(--color-divider); background:var(--color-bg); position:sticky; top:0; z-index:10;">
-    <div class="am-header-row" style="max-width:1240px; margin:0 auto; padding:22px 40px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
-      <button onClick="{{ goMarket }}" style="background:transparent; border:none; cursor:pointer; display:flex; align-items:center; gap:12px; padding:0;">
-        <span class="am-blob" style="width:34px; height:34px; background:radial-gradient(circle at 32% 32%, var(--color-accent-2-300), var(--color-accent-2-600) 65%, var(--color-accent-2-800)); box-shadow: inset -4px -5px 8px color-mix(in srgb, var(--color-accent-2-900) 40%, transparent);"></span>
-        <span class="am-brand-text" style="font-family:var(--font-heading); font-size:35px; letter-spacing:-0.01em;">algae.market</span>
-      </button>
-      <nav style="display:flex; gap:4px; align-items:center;">
-        <button class="am-nav-btn" onClick="{{ goVendors }}" aria-current="{{ vendorsCurrent }}">{{ t.navVendors }}</button>
-        <button class="am-nav-btn" onClick="{{ toggleLang }}" style="font-family:var(--font-body); font-weight:700; border-color:var(--color-neutral-300);">{{ langLabel }}</button>
-        <sc-if value="{{ isAdminUnlocked }}" hint-placeholder-val="{{ false }}">
-          <button class="am-nav-btn" onClick="{{ goAdmin }}" aria-current="{{ adminCurrent }}">{{ t.navAdmin }}</button>
-          <button class="am-nav-btn" onClick="{{ onLogout }}" style="font-size:16px; color:var(--color-neutral-700);">{{ t.signOut }}</button>
-        </sc-if>
-      </nav>
-    </div>
-  </header>
-
-  <sc-if value="{{ isVendors }}" hint-placeholder-val="{{ false }}">
-    <section class="am-hero" style="max-width:1240px; margin:0 auto; padding:72px 40px 32px; position:relative;">
-      <span class="am-blob am-hero-blob-1" style="position:absolute; top:56px; inset-inline-end:80px; width:190px; height:190px; background: radial-gradient(circle at 40% 40%, var(--color-accent-300), var(--color-accent-500) 70%); opacity:0.45; filter:blur(2px);"></span>
-      <div style="max-width:760px; position:relative;">
-        <h1 style="font-size:100px; line-height:0.96; letter-spacing:-0.02em; margin:0 0 var(--space-4);"><span style="color:var(--color-accent-2-700);">{{ t.heroTitle }}</span></h1>
-        <p style="font-size:25px; line-height:1.5; color:var(--color-neutral-700); max-width:54ch; margin:0;">{{ t.heroSub }}</p>
-      </div>
-    </section>
-
-    <section class="am-section" style="max-width:1240px; margin:0 auto; padding:24px 40px 96px;">
-      <div class="am-grid-3" style="display:grid; grid-template-columns:repeat(3, 1fr); gap:var(--space-6);">
-        <sc-for list="{{ vendorList }}" as="v" hint-placeholder-count="6">
-          <article class="card elev-sm" style="background:var(--color-neutral-100); border-radius:var(--radius-lg); padding:var(--space-6); display:flex; flex-direction:column; gap:var(--space-3);">
-            <div style="display:flex; align-items:center; gap:14px;">
-              <sc-if value="{{ v.hasLogo }}" hint-placeholder-val="{{ false }}"><img src="{{ v.logo }}" alt="{{ v.company }}" style="width:52px; height:52px; flex:none; object-fit:contain; border-radius:999px; background:#fff; padding:6px; box-sizing:border-box;"></sc-if>
-              <sc-if value="{{ v.noLogo }}" hint-placeholder-val="{{ true }}"><span class="am-blob" style="width:52px; height:52px; flex:none; background:radial-gradient(circle at 32% 32%, color-mix(in srgb, {{ v.tone }} 45%, var(--color-neutral-100)), {{ v.tone }} 75%); box-shadow: inset -3px -4px 7px color-mix(in srgb, var(--color-neutral-900) 22%, transparent);"></span></sc-if>
-              <div>
-                <h3 style="margin:0; line-height:1.1;">{{ v.company }}</h3>
-                <span class="am-label-mono">{{ v.origin }}</span>
-              </div>
-            </div>
-            <div style="display:flex; flex-wrap:wrap; gap:6px;">
-              <sc-for list="{{ v.cats }}" as="c" hint-placeholder-count="2">
-                <span class="tag tag-accent-2">{{ c }}</span>
-              </sc-for>
-            </div>
-            <div style="display:flex; justify-content:space-between; align-items:end; margin-top:auto; padding-top:var(--space-3); border-top:1px solid var(--color-divider);">
-              <div>
-                <h6 style="color:var(--color-neutral-700); margin-bottom:2px;">{{ t.contact }}</h6>
-                <div style="font-size:20px; font-weight:600;">{{ v.vendor }}</div>
-              </div>
-              <div style="text-align:end;">
-                <h6 style="color:var(--color-neutral-700); margin-bottom:2px;">{{ t.listings }}</h6>
-                <div style="font-family:var(--font-heading); font-size:32px;">{{ v.count }}</div>
-              </div>
-            </div>
-            <div class="am-card-actions" style="display:flex; gap:8px;">
-              <button class="btn btn-primary" onClick="{{ v.onOpen }}" style="flex:1;">{{ t.viewProducts }}</button>
-              <button class="btn btn-ghost" onClick="{{ v.onContact }}" style="flex:1;">{{ t.contactBtn }}</button>
-            </div>
-          </article>
-        </sc-for>
-      </div>
-    </section>
-  </sc-if>
-
-  <sc-if value="{{ isVendor }}" hint-placeholder-val="{{ false }}">
-    <section class="am-detail" style="max-width:1240px; margin:0 auto; padding:40px 40px 96px;">
-      <button class="btn btn-ghost" onClick="{{ goVendors }}" style="margin-bottom:var(--space-6);">{{ t.allVendors }}</button>
-      <div style="display:flex; align-items:center; gap:20px; flex-wrap:wrap;">
-        <sc-if value="{{ vendor.hasLogo }}" hint-placeholder-val="{{ false }}"><img src="{{ vendor.logo }}" alt="{{ vendor.company }}" style="width:84px; height:84px; flex:none; object-fit:contain; border-radius:999px; background:#fff; padding:10px; box-sizing:border-box;"></sc-if>
-        <sc-if value="{{ vendor.noLogo }}" hint-placeholder-val="{{ true }}"><span class="am-blob" style="width:84px; height:84px; flex:none; background:radial-gradient(circle at 32% 32%, color-mix(in srgb, {{ vendor.tone }} 45%, var(--color-neutral-100)), {{ vendor.tone }} 75%); box-shadow: inset -4px -6px 10px color-mix(in srgb, var(--color-neutral-900) 22%, transparent);"></span></sc-if>
-        <div>
-          <h6 class="am-kicker" style="color:var(--color-accent-700); margin-bottom:8px;">{{ vendor.origin }}</h6>
-          <h1 class="am-detail-title" style="font-size:79px; line-height:1; margin:0; letter-spacing:-0.02em;">{{ vendor.company }}</h1>
-        </div>
-      </div>
-      <div class="am-detail-stats" style="display:grid; grid-template-columns:repeat(3, 1fr); gap:var(--space-4); background:var(--color-surface); border-radius:var(--radius-lg); padding:var(--space-6); margin:var(--space-6) 0 var(--space-8);">
-        <div><h6 style="color:var(--color-neutral-700);">{{ t.contact }}</h6><div style="font-size:23px; font-weight:600;">{{ vendor.vendor }}</div></div>
-        <div><h6 style="color:var(--color-neutral-700);">{{ t.phone }}</h6><a dir="ltr" href="{{ vendor.tel }}" style="font-size:23px; font-weight:600; color:var(--color-accent-700);">{{ vendor.phone }}</a></div>
-        <div><h6 style="color:var(--color-neutral-700);">{{ t.listings }}</h6><div style="font-family:var(--font-heading); font-size:35px;">{{ vendor.count }}</div></div>
-      </div>
-      <h4 style="margin:0 0 var(--space-4);">{{ t.productsFrom }} {{ vendor.company }}</h4>
-      <div class="am-grid-3" style="display:grid; grid-template-columns:repeat(3, 1fr); gap:var(--space-6);">
-        <sc-for list="{{ vendorProducts }}" as="p" hint-placeholder-count="3">
-          <article class="card elev-sm" style="background:var(--color-neutral-100); border-radius:var(--radius-lg); overflow:hidden; display:flex; flex-direction:column; padding:var(--space-4);">
-            <div class="washed am-imgph" style="--tone: {{ p.tone }}; background: color-mix(in srgb, {{ p.tone }} 18%, var(--color-neutral-100));">
-              <sc-if value="{{ p.hasImage }}" hint-placeholder-val="{{ false }}">
-                <img src="{{ p.image }}" alt="{{ p.name }}" referrerpolicy="no-referrer" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
-              </sc-if>
-              <sc-if value="{{ p.noImage }}" hint-placeholder-val="{{ true }}">
-                <span class="am-label-mono" style="background:var(--color-neutral-100); padding:4px 10px; border-radius:999px;">{{ p.imageLabel }}</span>
-              </sc-if>
-            </div>
-            <div style="padding:var(--space-4) var(--space-2) var(--space-2); display:flex; flex-direction:column; gap:var(--space-2); flex:1;">
-              <div style="display:flex; justify-content:space-between; align-items:baseline; gap:12px;">
-                <span class="tag tag-accent-2">{{ p.category }}</span>
-                <span class="am-label-mono">{{ p.origin }}</span>
-              </div>
-              <h3 style="margin:0;">{{ p.name }}</h3>
-              <div style="display:flex; flex-direction:column; margin-top:auto; padding-top:var(--space-3); border-top:1px solid var(--color-divider);">
-                <div style="display:flex; justify-content:space-between; align-items:end;">
-                  <h6 style="color:var(--color-neutral-700); margin:0;">{{ t.price }}</h6>
-                  <div style="font-family:var(--font-heading); font-size:29px;">{{ p.priceLine }}</div>
-                </div>
-                <sc-if value="{{ p.hasPriceNote }}" hint-placeholder-val="{{ false }}">
-                  <div style="font-size:15px; color:var(--color-neutral-600); margin-top:4px; text-align:end;">{{ p.price_note }}</div>
-                </sc-if>
-              </div>
-              <div class="am-card-actions" style="display:flex; gap:8px; margin-top:var(--space-3);">
-                <button class="btn btn-ghost" onClick="{{ p.onView }}" style="flex:1;">{{ t.viewDetails }}</button>
-                <button class="btn btn-primary" onClick="{{ p.onContact }}" style="flex:1;">{{ t.contactBtn }}</button>
-              </div>
-            </div>
-          </article>
-        </sc-for>
-      </div>
-    </section>
-  </sc-if>
-
-  <sc-if value="{{ isDetail }}" hint-placeholder-val="{{ false }}">
-    <section class="am-detail" style="max-width:1120px; margin:0 auto; padding:40px 40px 96px;">
-      <button class="btn btn-ghost" onClick="{{ goMarket }}" style="margin-bottom:var(--space-6);">{{ t.back }}</button>
-      <div class="am-detail-grid" style="display:grid; grid-template-columns:1.05fr 1fr; gap:var(--space-8); align-items:start;">
-        <div class="washed am-imgph" style="--tone: {{ detail.tone }}; background: color-mix(in srgb, {{ detail.tone }} 22%, var(--color-neutral-100)); aspect-ratio: 1 / 1; border-radius:var(--radius-lg);">
-          <sc-if value="{{ detail.hasImage }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ detail.image }}" alt="{{ detail.name }}" referrerpolicy="no-referrer" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
-          </sc-if>
-          <sc-if value="{{ detail.noImage }}" hint-placeholder-val="{{ true }}">
-            <span class="am-label-mono" style="background:var(--color-neutral-100); padding:6px 12px; border-radius:999px;">{{ detail.imageLabel }}</span>
-          </sc-if>
-        </div>
-        <div>
-          <span class="tag tag-accent-2" style="margin-bottom:var(--space-3); display:inline-block;">{{ detail.category }}</span>
-          <h1 class="am-detail-title" style="font-size:85px; line-height:1; margin:0 0 var(--space-6); letter-spacing:-0.02em;">{{ detail.name }}</h1>
-
-          <div class="am-detail-stats" style="display:grid; grid-template-columns:1fr 1fr; gap:var(--space-4); background:var(--color-surface); border-radius:var(--radius-lg); padding:var(--space-6);">
-            <div>
-              <h6 style="color:var(--color-neutral-700);">{{ t.price }}</h6>
-              <div style="font-family:var(--font-heading); font-size:37px;">{{ detail.priceLine }}</div>
-              <sc-if value="{{ detail.hasPriceNote }}" hint-placeholder-val="{{ false }}">
-                <div style="font-size:16px; color:var(--color-neutral-600); margin-top:4px;">{{ detail.price_note }}</div>
-              </sc-if>
-            </div>
-            <div><h6 style="color:var(--color-neutral-700);">{{ t.origin }}</h6><div style="font-family:var(--font-heading); font-size:29px;">{{ detail.origin }}</div></div>
-            <div><h6 style="color:var(--color-neutral-700);">{{ t.vendor }}</h6><div style="font-size:23px; font-weight:600;">{{ detail.vendor }}</div></div>
-            <div><h6 style="color:var(--color-neutral-700);">{{ t.company }}</h6><button onClick="{{ detail.onVendor }}" style="background:transparent; border:none; padding:0; cursor:pointer; font-family:var(--font-body); font-size:23px; font-weight:600; color:var(--color-accent-700); text-align:start; text-decoration:underline; text-underline-offset:3px;">{{ detail.company }}</button></div>
-          </div>
-
-          <button class="btn btn-primary" onClick="{{ detail.onContact }}" style="margin-top:var(--space-6); padding:16px 28px; font-size:21px;">{{ t.contactVendorBtn }}</button>
-        </div>
-      </div>
-    </section>
-  </sc-if>
-
-  <sc-if value="{{ isLogin }}" hint-placeholder-val="{{ false }}">
-    <section style="max-width:460px; margin:0 auto; padding:96px 40px 120px;">
-      <h6 style="color:var(--color-accent-700); margin-bottom:var(--space-3);">{{ t.restricted }}</h6>
-      <h1 style="font-size:69px; line-height:1; margin:0 0 var(--space-3);">{{ t.signIn }}</h1>
-      <p style="color:var(--color-neutral-700); margin:0 0 var(--space-6);">{{ t.signInSub }}</p>
-      <form onSubmit="{{ onLogin }}" style="display:flex; flex-direction:column; gap:var(--space-3);">
-        <label style="display:flex; flex-direction:column; gap:6px;">
-          <span style="font-size:17px; font-weight:600;">{{ t.password }}</span>
-          <input class="am-input" name="password" type="password" autofocus="" required="" placeholder="••••••••">
-        </label>
-        <sc-if value="{{ loginError }}" hint-placeholder-val="{{ false }}">
-          <span style="font-size:17px; color:var(--color-accent-700); font-weight:600;">{{ t.wrongPw }}</span>
-        </sc-if>
-        <button type="submit" class="btn btn-primary" style="padding:14px 20px; margin-top:var(--space-2);">{{ t.unlock }}</button>
-        <button type="button" class="btn btn-ghost" onClick="{{ goMarket }}" style="margin-top:var(--space-1);">{{ t.back }}</button>
-        
-      </form>
-    </section>
-  </sc-if>
-
-  <sc-if value="{{ isAdmin }}" hint-placeholder-val="{{ false }}">
-    <section class="am-admin" style="max-width:900px; margin:0 auto; padding:64px 40px 120px; position:relative;">
-      <span class="am-blob" style="position:absolute; top:80px; inset-inline-end:-40px; width:180px; height:180px; background: var(--color-accent-2-200); opacity:0.6;"></span>
-      <h6 style="color:var(--color-accent-700); margin-bottom:var(--space-3);">{{ t.adminKicker }}</h6>
-      <h1 class="am-admin-title" style="font-size:85px; line-height:1; margin:0 0 var(--space-3);">{{ t.adminTitle }}</h1>
-      <p style="font-size:23px; color:var(--color-neutral-700); max-width:60ch; margin:0 0 var(--space-6);">{{ t.adminSub }}</p>
-
-      <sc-if value="{{ isConfigured }}" hint-placeholder-val="{{ false }}">
-        <div style="display:flex; align-items:center; gap:10px; background:color-mix(in srgb, var(--color-accent-2-200) 60%, transparent); border:1px solid var(--color-accent-2-300); border-radius:var(--radius-md); padding:14px 18px; margin-bottom:var(--space-6);">
-          <span style="width:10px; height:10px; border-radius:999px; background:var(--color-accent-2-700);"></span>
-          <span style="font-size:18px; font-weight:600;">{{ t.connected }}</span>
-        </div>
-      </sc-if>
-      <sc-if value="{{ notConfigured }}" hint-placeholder-val="{{ true }}">
-        <div style="background:var(--color-accent-100); border:1px solid var(--color-accent-300); border-radius:var(--radius-md); padding:16px 20px; margin-bottom:var(--space-6);">
-          <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
-            <span style="width:10px; height:10px; border-radius:999px; background:var(--color-accent-600);"></span>
-            <span style="font-size:18px; font-weight:700;">{{ t.notConnected }}</span>
-          </div>
-          <p style="font-size:17px; color:var(--color-neutral-700); margin:0;">{{ t.setup1 }} <code>Algae Market.dc.html</code> {{ t.setup2 }} <code>SUPABASE_URL</code> + <code>SUPABASE_ANON</code>.</p>
-        </div>
-      </sc-if>
-      <sc-if value="{{ hasRemoteError }}" hint-placeholder-val="{{ false }}">
-        <div style="background:color-mix(in srgb, var(--color-accent-200) 70%, transparent); border:1px solid var(--color-accent-400); border-radius:var(--radius-md); padding:12px 16px; margin-bottom:var(--space-4); font-size:17px; color:var(--color-accent-800);">
-          {{ t.sbError }} {{ remoteError }}
-        </div>
-      </sc-if>
-
-      <form class="am-form" onSubmit="{{ onSubmit }}" style="display:grid; grid-template-columns:1fr 1fr; gap:var(--space-4) var(--space-6);">
-        <h4 style="grid-column:1 / -1; margin:var(--space-3) 0 0; border-top:1px solid var(--color-divider); padding-top:var(--space-4);">{{ t.sec1 }}</h4>
-
-        <div style="grid-column:1 / -1; display:flex; gap:8px; flex-wrap:wrap;">
-          <button type="button" class="am-chip" onClick="{{ onPickExisting }}" aria-pressed="{{ existingMode }}">{{ t.existing }}</button>
-          <button type="button" class="am-chip" onClick="{{ onPickNew }}" aria-pressed="{{ newVendorMode }}">{{ t.newV }}</button>
-        </div>
-
-        <sc-if value="{{ existingMode }}" hint-placeholder-val="{{ false }}">
-          <label style="grid-column:1 / -1; display:flex; flex-direction:column; gap:6px;">
-            <span style="font-size:17px; font-weight:600;">{{ t.chooseV }}</span>
-            <select class="am-select" name="existingVendor" value="{{ selectedVendor }}" onChange="{{ onSelectVendor }}">
-              <sc-for list="{{ vendorOptions }}" as="o" hint-placeholder-count="3">
-                <option value="{{ o.company }}">{{ o.label }}</option>
-              </sc-for>
-            </select>
-          </label>
-        </sc-if>
-
-        <sc-if value="{{ newVendorMode }}" hint-placeholder-val="{{ true }}">
-          <label style="display:flex; flex-direction:column; gap:6px;">
-            <span style="font-size:17px; font-weight:600;">{{ t.companyName }}</span>
-            <input class="am-input" name="company" placeholder="{{ t.phCompany }}">
-          </label>
-          <label style="display:flex; flex-direction:column; gap:6px;">
-            <span style="font-size:17px; font-weight:600;">{{ t.contactName }}</span>
-            <input class="am-input" name="vendorName" placeholder="{{ t.phContact }}">
-          </label>
-          <label style="display:flex; flex-direction:column; gap:6px;">
-            <span style="font-size:17px; font-weight:600;">{{ t.phoneLabel }}</span>
-            <input class="am-input" name="phone" dir="ltr" style="text-align:{{ inputAlign }};" placeholder="01000000000">
-          </label>
-          <label style="display:flex; flex-direction:column; gap:6px;">
-            <span style="font-size:17px; font-weight:600;">{{ t.originLabel }}</span>
-            <input class="am-input" name="origin" placeholder="{{ t.phOrigin }}">
-          </label>
-        </sc-if>
-
-        <h4 style="grid-column:1 / -1; margin:var(--space-4) 0 0; border-top:1px solid var(--color-divider); padding-top:var(--space-4);">{{ t.sec2 }}</h4>
-        <p style="grid-column:1 / -1; margin:0; font-size:18px; color:var(--color-neutral-700);">{{ t.sec2Sub }}</p>
-
-        <sc-for list="{{ productRows }}" as="row" hint-placeholder-count="1">
-          <div style="grid-column:1 / -1; background:var(--color-surface); border-radius:var(--radius-lg); padding:var(--space-5); display:grid; grid-template-columns:1fr 1fr; gap:var(--space-4) var(--space-6);">
-            <div style="grid-column:1 / -1; display:flex; justify-content:space-between; align-items:center;">
-              <h6 style="margin:0; color:var(--color-neutral-700);">{{ t.product }} {{ row.num }}</h6>
-              <sc-if value="{{ row.removable }}" hint-placeholder-val="{{ false }}">
-                <button type="button" class="btn btn-ghost" onClick="{{ row.onRemove }}" style="padding:6px 14px; font-size:17px;">{{ t.remove }}</button>
-              </sc-if>
-            </div>
-            <label style="grid-column:1 / -1; display:flex; flex-direction:column; gap:6px;">
-              <span style="font-size:17px; font-weight:600;">{{ t.productName }}</span>
-              <input class="am-input" value="{{ row.name }}" onChange="{{ row.setName }}" placeholder="{{ t.phName }}">
-            </label>
-            <label style="display:flex; flex-direction:column; gap:6px;">
-              <span style="font-size:17px; font-weight:600;">{{ t.category }}</span>
-              <input class="am-input" list="am-cats" value="{{ row.category }}" onChange="{{ row.setCategory }}" placeholder="{{ t.phCat }}">
-              <datalist id="am-cats">
-                <sc-for list="{{ categoryOptions }}" as="c" hint-placeholder-count="3">
-                  <option value="{{ c }}"></option>
-                </sc-for>
-              </datalist>
-            </label>
-            <div style="grid-column:1 / -1; display:grid; grid-template-columns: 1.3fr 0.8fr 1.3fr 0.8fr; gap:12px;">
-              <label style="display:flex; flex-direction:column; gap:6px;">
-                <span style="font-size:17px; font-weight:600;">{{ t.priceAmount }}</span>
-                <input class="am-input" value="{{ row.price_amount }}" onChange="{{ row.setPriceAmount }}" type="number" step="0.01" placeholder="250">
-              </label>
-              <label style="display:flex; flex-direction:column; gap:6px;">
-                <span style="font-size:17px; font-weight:600;">{{ t.priceCurrency }}</span>
-                <select class="am-select" value="{{ row.price_currency }}" onChange="{{ row.setPriceCurrency }}">
-                  <option value="EGP">EGP</option>
-                  <option value="USD">USD</option>
-                  <option value="EUR">EUR</option>
-                </select>
-              </label>
-              <label style="display:flex; flex-direction:column; gap:6px;">
-                <span style="font-size:17px; font-weight:600;">{{ t.pricePerAmount }}</span>
-                <input class="am-input" value="{{ row.price_per_amount }}" onChange="{{ row.setPricePerAmount }}" type="number" step="0.01" placeholder="100">
-              </label>
-              <label style="display:flex; flex-direction:column; gap:6px;">
-                <span style="font-size:17px; font-weight:600;">{{ t.pricePerUnit }}</span>
-                <select class="am-select" value="{{ row.price_per_unit }}" onChange="{{ row.setPricePerUnit }}">
-                  <option value="g">g</option>
-                  <option value="kg">kg</option>
-                  <option value="L">L</option>
-                  <option value="ml">ml</option>
-                  <option value="capsule">capsule</option>
-                  <option value="tablet">tablet</option>
-                </select>
-              </label>
-            </div>
-            <label style="grid-column:1 / -1; display:flex; flex-direction:column; gap:6px;">
-              <span style="font-size:17px; font-weight:600;">{{ t.priceNote }}</span>
-              <input class="am-input" value="{{ row.price_note }}" onChange="{{ row.setPriceNote }}" placeholder="{{ t.phPriceNote }}">
-            </label>
-            <label style="grid-column:1 / -1; display:flex; flex-direction:column; gap:6px;">
-              <span style="font-size:17px; font-weight:600;">{{ t.photoLink }}</span>
-              <input class="am-input" value="{{ row.image }}" onChange="{{ row.setImage }}" dir="ltr" style="text-align:{{ inputAlign }};" placeholder="{{ t.phPhoto }}">
-              <span style="font-size:16px; color:var(--color-neutral-700);">{{ t.driveNote }}</span>
-            </label>
-          </div>
-        </sc-for>
-
-        <div style="grid-column:1 / -1;">
-          <button type="button" class="btn btn-secondary" onClick="{{ onAddRow }}">{{ t.addRow }}</button>
-        </div>
-
-        <sc-if value="{{ formError }}" hint-placeholder-val="{{ false }}">
-          <span style="grid-column:1 / -1; font-size:17px; font-weight:600; color:var(--color-accent-700);">{{ formError }}</span>
-        </sc-if>
-
-        <div class="am-admin-actions" style="grid-column:1 / -1; display:flex; justify-content:space-between; align-items:center; margin-top:var(--space-4); padding-top:var(--space-6); border-top:1px solid var(--color-divider);">
-          <sc-if value="{{ savedFlash }}" hint-placeholder-val="{{ false }}">
-            <span style="font-size:18px; color:var(--color-accent-2-800); font-weight:600;">{{ t.published }}</span>
-          </sc-if>
-          <sc-if value="{{ notSaved }}" hint-placeholder-val="{{ true }}">
-            <span style="font-size:17px; color:var(--color-neutral-700);">{{ saveHint }}</span>
-          </sc-if>
-          <button type="submit" class="btn btn-primary" style="padding:14px 28px; font-size:20px;">{{ submitLabel }}</button>
-        </div>
-      </form>
-
-      <sc-if value="{{ hasUserProducts }}" hint-placeholder-val="{{ false }}">
-        <div style="margin-top:var(--space-8); background:var(--color-surface); border-radius:var(--radius-lg); padding:var(--space-6);">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:var(--space-3);">
-            <h4 style="margin:0;">{{ t.jsonTitle }}</h4>
-            <div style="display:flex; gap:8px;">
-              <button type="button" class="btn btn-ghost" onClick="{{ onCopyJson }}">{{ copyLabel }}</button>
-              <button type="button" class="btn btn-ghost" onClick="{{ onClearProducts }}">{{ t.clearAll }}</button>
-            </div>
-          </div>
-          <p class="text-muted" style="margin-bottom:var(--space-3);">{{ t.jsonSub }}</p>
-          <pre dir="ltr" style="background:var(--color-neutral-100); border:1px solid var(--color-divider); border-radius:var(--radius-md); padding:var(--space-4); font-family:ui-monospace, 'SF Mono', Menlo, monospace; font-size:16px; line-height:1.55; overflow:auto; max-height:340px; margin:0;">{{ userProductsJson }}</pre>
-        </div>
-      </sc-if>
-    </section>
-  </sc-if>
-
-  <footer class="am-footer" style="border-top:1px solid var(--color-divider); padding:32px 40px; max-width:1240px; margin:0 auto; display:flex; justify-content:space-between;">
-    <span class="text-muted" style="font-size:17px;">{{ t.footer }}</span>
-    <div style="display:flex; gap:var(--space-3); align-items:center;">
-      <button onClick="{{ goAdmin }}" style="background:transparent; border:none; padding:0; cursor:pointer; font-family:var(--font-body); font-size:17px; color:var(--color-neutral-600); text-decoration:underline; text-underline-offset:3px;">{{ t.adminLink }}</button>
-      <span class="text-muted" style="font-size:17px;">© 2026</span>
-    </div>
-  </footer>
-
-  <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
-    <div class="dialog-backdrop" onClick="{{ closeModal }}" style="position:fixed; inset:0; background: color-mix(in srgb, var(--color-neutral-900) 55%, transparent); display:flex; align-items:center; justify-content:center; padding:24px; z-index:50; backdrop-filter:blur(4px);">
-      <div class="dialog elev-lg am-modal" onClick="{{ stopProp }}" style="background:var(--color-neutral-100); border-radius:var(--radius-lg); max-width:520px; width:100%; padding:var(--space-8); position:relative;">
-        <button class="btn btn-icon" onClick="{{ closeModal }}" aria-label="{{ t.close }}" style="position:absolute; top:16px; inset-inline-end:16px;">✕</button>
-        <h6 style="color:var(--color-accent-700); margin-bottom:var(--space-2);">{{ t.contactVendor }}</h6>
-        <h2 style="margin:0 0 var(--space-6);">{{ modalVendor }}</h2>
-        <div style="display:flex; flex-direction:column; gap:var(--space-3); border-top:1px solid var(--color-divider); padding-top:var(--space-4);">
-          <div class="am-modal-row" style="display:grid; grid-template-columns:130px 1fr; gap:12px; align-items:baseline;">
-            <h6 style="color:var(--color-neutral-700); margin:0;">{{ t.vendorName }}</h6>
-            <span style="font-size:21px; font-weight:600;">{{ modalVendor }}</span>
-          </div>
-          <div class="am-modal-row" style="display:grid; grid-template-columns:130px 1fr; gap:12px; align-items:baseline;">
-            <h6 style="color:var(--color-neutral-700); margin:0;">{{ t.company }}</h6>
-            <span style="font-size:21px; font-weight:600;">{{ modalCompany }}</span>
-          </div>
-          <div class="am-modal-row" style="display:grid; grid-template-columns:130px 1fr; gap:12px; align-items:baseline;">
-            <h6 style="color:var(--color-neutral-700); margin:0;">{{ t.phone }}</h6>
-            <a dir="ltr" href="{{ modalTel }}" style="font-size:21px; font-weight:600; color:var(--color-accent-700);">{{ modalPhone }}</a>
-          </div>
-        </div>
-        <a class="btn btn-primary btn-block" href="{{ modalTel }}" style="margin-top:var(--space-6); padding:14px 20px;">{{ t.call }} {{ modalVendor }} {{ t.fwd }}</a>
-      </div>
-    </div>
-  </sc-if>
-
-</div>
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;1280&quot;,&quot;height&quot;:&quot;900&quot;}}">
-class Component extends DCLogic {
-  // ── Supabase config ─────────────────────────────────────
-  // 1) Create a free project at https://supabase.com
-  // 2) SQL editor, run:
-  //      create table products (
-  //        id text primary key, name text, category text,
-  //        price_amount numeric, price_currency text,
-  //        price_per_amount numeric, price_per_unit text, price_note text,
-  //        vendor text, company text, phone text,
-  //        origin text, tone text, image text,
-  //        created_at timestamptz default now()
-  //      );
-  //      alter table products enable row level security;
-  //      create policy "public read"   on products for select using (true);
-  //      create policy "public insert" on products for insert with check (true);
-  // 3) Paste your Project URL + anon public key below:
-  SUPABASE_URL = 'https://xurabhlobkoagwnqnyey.supabase.co';
-  SUPABASE_ANON = 'sb_publishable_DF0ICPjgpjzBZozw9syGiQ_SKwnxxJd';
-  ADMIN_HASH = '326e9bb29326ba435f3164136b691d93e3d4891451fa4b1a50e02f7c68d01850';
-
-  state = {
-    page: 'vendors',
-    filter: 'All',
-    modal: null,
-    detailId: null,
-    vendorKey: null,
-    userProducts: [],
-    savedFlash: false,
-    copied: false,
-    adminUnlocked: false,
-    loginError: false,
-    loading: false,
-    remoteError: '',
-    lang: (() => { try { return localStorage.getItem('algae.market.lang') || 'ar'; } catch (e) { return 'ar'; } })(),
-    vendorMode: 'new',
-    selectedVendor: '',
-    formError: '',
-    rows: [{ name:'', category:'', price_amount:'', price_currency:'EGP', price_per_amount:'', price_per_unit:'g', price_note:'', image:'' }],
-  };
-
-  blankRow() { return { name:'', category:'', price_amount:'', price_currency:'EGP', price_per_amount:'', price_per_unit:'g', price_note:'', image:'' }; }
-
-  setRow(i, patch) {
-    this.setState(s => ({ rows: s.rows.map((r, k) => k === i ? { ...r, ...patch } : r) }));
-  }
-
-  get supabase() {
-    if (!this.SUPABASE_URL || !this.SUPABASE_ANON || !window.supabase) return null;
-    if (!this._client) this._client = window.supabase.createClient(this.SUPABASE_URL, this.SUPABASE_ANON);
-    return this._client;
-  }
-
-  async fetchProducts() {
-    const c = this.supabase;
-    if (!c) return;
-    this.setState({ loading: true, remoteError: '' });
-    const { data, error } = await c.from('products').select('*').order('created_at', { ascending: false });
-    if (error) { this.setState({ loading: false, remoteError: error.message }); return; }
-    this.setState({ userProducts: (data || []).filter(Boolean), loading: false });
-  }
-
-  componentDidMount() {
-    if (this.supabase) {
-      this.fetchProducts();
-    } else {
-      try {
-        const raw = localStorage.getItem('algae.market.products');
-        if (raw) this.setState({ userProducts: JSON.parse(raw) });
-      } catch (e) {}
-    }
-    try {
-      const auth = sessionStorage.getItem('algae.market.admin');
-      if (auth === '1') this.setState({ adminUnlocked: true });
-    } catch(e){}
-  }
-
-  seed() { return []; }
-
-  imageFor(p) { return p.image || ''; }
-
-  logoFor(company) { const c = (company || '').replace(/\s/g, ''); return /ايكيوب|ايكوب|ecubed/i.test(c) ? 'assets/ecubed-logo.png' : ''; }
-
-  normalizeImage(u) {
-    u = (u || '').trim();
-    const m = u.match(/drive\.google\.com\/(?:open\?id=|file\/d\/|uc\?(?:export=\w+&)?id=)([\w-]+)/);
-    return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w1200' : u;
-  }
-
-  toArabicDigits(n) {
-    return String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[+d]);
-  }
-
-  formatPrice(p, ar) {
-    if (p.price_amount == null || p.price_amount === '') return '';
-    const curMap = { EGP: ar ? 'ج.م' : 'EGP', USD: '$', EUR: '€' };
-    const unitMap = {
-      g: ar ? 'جرام' : 'g',
-      kg: ar ? 'كجم' : 'kg',
-      L: ar ? 'لتر' : 'L',
-      ml: ar ? 'مل' : 'ml',
-      capsule: ar ? 'كبسولة' : 'capsule',
-      tablet: ar ? 'قرص' : 'tablet',
-    };
-    const amt = ar ? this.toArabicDigits(p.price_amount) : p.price_amount;
-    const cur = curMap[p.price_currency] || p.price_currency || '';
-    let s = amt + (cur ? ' ' + cur : '');
-    if (p.price_per_amount != null && p.price_per_amount !== '') {
-      const pa = ar ? this.toArabicDigits(p.price_per_amount) : p.price_per_amount;
-      const pu = unitMap[p.price_per_unit] || p.price_per_unit || '';
-      s += ' / ' + pa + (pu ? ' ' + pu : '');
-    }
-    return s;
-  }
-
-  allProducts() { return [...(this.state.userProducts || []), ...this.seed()].filter(Boolean); }
-
-  vendorGroups() {
-    const map = new Map();
-    for (const p of this.allProducts()) {
-      const key = (p.company || 'غير معروف').trim();
-      if (!map.has(key)) map.set(key, { company: key, vendor: p.vendor, phone: p.phone, origin: p.origin, tone: p.tone || 'var(--color-accent-2-500)', items: [] });
-      map.get(key).items.push(p);
-    }
-    return [...map.values()];
-  }
-
-  renderVals() {
-    const { page, filter, modal, detailId, vendorKey, userProducts, savedFlash, copied, adminUnlocked, loginError } = this.state;
-    const ar = this.state.lang !== 'en';
-    const T = {"navVendors":["الموردون","Vendors"],"navAdmin":["إضافة مورد","Add vendor"],"signOut":["تسجيل الخروج","Sign out"],"heroTitle":["الموردون","Vendors"],"heroSub":["كل الشركات المدرجة على algae.market. افتح أي شركة لترى منتجاتها.","Every company listed on algae.market. Open one to see its products."],"contact":["جهة الاتصال","Contact"],"listings":["المنتجات","Products"],"viewProducts":["عرض المنتجات","View products"],"contactBtn":["تواصل","Contact"],"allVendors":["→ كل الموردين","← All vendors"],"phone":["الهاتف","Phone"],"price":["السعر","Price"],"viewDetails":["عرض التفاصيل","View details"],"back":["→ رجوع","← Back"],"origin":["المنشأ","Origin"],"vendor":["المورد","Vendor"],"company":["الشركة","Company"],"contactVendorBtn":["تواصل مع المورد ←","Contact vendor →"],"restricted":["منطقة مقيدة · للمشرف فقط","Restricted · admin only"],"signIn":["تسجيل الدخول.","Sign in."],"signInSub":["صاحب الموقع فقط يمكنه نشر المنتجات. أدخل كلمة مرور المشرف للمتابعة.","Only the site owner can publish listings. Enter the admin password to continue."],"password":["كلمة المرور","Password"],"wrongPw":["كلمة المرور غير صحيحة. حاول مرة أخرى.","Incorrect password. Try again."],"unlock":["دخول لوحة المشرف ←","Unlock admin →"],"demoPw":["كلمة المرور التجريبية: ","Demo password: "],"adminKicker":["المشرف · إضافة الموردين","Admin · vendor intake"],"adminTitle":["إضافة مورد.","Add a vendor."],"adminSub":["أنشئ موردًا جديدًا وانشر منتجاته — أو أضف منتجات لمورد موجود بالفعل. هذه الصفحة لك وحدك، وكل ما تنشره يظهر فورًا للجميع.","Create a new vendor and publish what they sell — or add products to an existing vendor. Only you can reach this page; everything goes live immediately."],"connected":["متصل بـ Supabase — المنتجات الجديدة تظهر لكل الزوار.","Connected to Supabase — new listings publish to every visitor."],"notConnected":["Supabase غير متصل — المنتجات تُحفظ في متصفحك فقط.","Supabase not connected — listings only save to your browser."],"sec1":["٠١ — المورد","01 — Vendor"],"existing":["مورد موجود","Existing vendor"],"newV":["مورد جديد","New vendor"],"chooseV":["اختر المورد","Choose vendor"],"companyName":["اسم الشركة","Company name"],"contactName":["اسم المسؤول","Contact name"],"phoneLabel":["رقم الهاتف (يظهر في نافذة التواصل)","Phone (shown in contact popup)"],"originLabel":["الدولة / المنشأ","Country / origin"],"sec2":["٠٢ — المنتجات","02 — Products"],"sec2Sub":["أضف كل المنتجات التي يبيعها هذا المورد — استخدم «إضافة منتج آخر» لكل منتج إضافي.","Add every product this vendor sells — use “Add another product” for each extra one."],"remove":["حذف","Remove"],"productName":["اسم المنتج","Product name"],"category":["الفئة","Category"],"priceAmount":["المبلغ","Amount"],"priceCurrency":["العملة","Currency"],"pricePerAmount":["لكل كمية","Per amount"],"pricePerUnit":["الوحدة","Unit"],"priceNote":["ملاحظة السعر (اختياري)","Price note (optional)"],"phPriceNote":["مثال: + مصاريف الشحن","e.g. + shipping"],"photoLink":["رابط الصورة (اختياري)","Photo link (optional)"],"driveNote":["روابط Google Drive تعمل إذا كان الملف مشاركًا مع «أي شخص لديه الرابط».","Google Drive links work if the file is shared as “Anyone with the link”."],"addRow":["+ إضافة منتج آخر","+ Add another product"],"published":["✓ تم النشر — ظاهر الآن في صفحة المورد.","✓ Published — live on the vendor page."],"jsonTitle":["منتجاتك — JSON","Your listings — JSON"],"clearAll":["حذف الكل","Clear all"],"jsonSub":["كل المنتجات المنشورة في قاعدة البيانات، بصيغة JSON للنسخ الاحتياطي.","Every listing in the database, as JSON for backup."],"footer":["algae.market — دليل للموردين، وليس متجرًا","algae.market — a vendor directory, not a store"],"adminLink":["المشرف","Admin"],"contactVendor":["تواصل مع المورد","Contact vendor"],"vendorName":["اسم المورد","Vendor name"],"productsFrom":["منتجات","Products from"],"product":["منتج","Product"],"call":["اتصل بـ","Call"],"fwd":["←","→"],"sbError":["خطأ من Supabase:","Supabase error:"],"setup1":["للنشر لكل الزوار: افتح ملف","To publish to every visitor, open"],"setup2":["وضع قيم","and set"],"phCompany":["مثال: ايكيوبد","e.g. Verde Alga Coop."],"phContact":["مثال: أحمد محمد","e.g. Nora Alvarez"],"phOrigin":["مثال: القاهرة، مصر","e.g. Cairo, Egypt"],"phName":["مثال: بودرة سبيرولينا، درجة غذائية","e.g. Spirulina powder, food grade"],"phCat":["مثال: بودرة، مستخلص، كتلة حيوية طازجة","e.g. Powder, Extract, Fresh biomass"],"phPhoto":["https://… أو assets/photo.webp","https://… or assets/photo.webp"],"close":["إغلاق","Close"]};
-    const t = {}; for (const k in T) t[k] = T[k][ar ? 0 : 1];
-    const openVendor = (key) => { this.setState({ page: 'vendor', vendorKey: key }); window.scrollTo(0,0); };
-    const products = this.allProducts();
-    const cats = ['All','Spirulina powder','Chlorella powder'];
-    const visible = filter === 'All' ? products : products.filter(p => p.category === filter);
-
-    const categoryChips = cats.map(c => ({
-      label: c,
-      active: c === filter,
-      onClick: () => this.setState({ filter: c }),
-    }));
-
-    const decorate = (p) => (p = p || {}, {
-      ...p,
-      tone: p.tone || 'var(--color-accent-2-500)',
-      imageLabel: `${ar ? 'صورة المنتج' : 'product shot'} — ${p.category || ''}`,
-      image: this.imageFor(p),
-      hasImage: !!this.imageFor(p),
-      noImage: !this.imageFor(p),
-      priceLine: this.formatPrice(p, ar),
-      hasPriceNote: !!(p.price_note && String(p.price_note).trim()),
-      onContact: () => this.setState({ modal: p }),
-      onView: () => { this.setState({ page: 'detail', detailId: p.id }); window.scrollTo(0,0); },
-      onVendor: () => openVendor((p.company || 'غير معروف').trim()),
-    });
-
-    const groups = this.vendorGroups();
-    const vendorList = groups.map(g => ({
-      company: g.company, vendor: g.vendor, origin: g.origin, tone: g.tone,
-      logo: this.logoFor(g.company), hasLogo: !!this.logoFor(g.company), noLogo: !this.logoFor(g.company),
-      count: g.items.length,
-      cats: [...new Set(g.items.map(i => i.category))],
-      onOpen: () => openVendor(g.company),
-      onContact: () => this.setState({ modal: g.items[0] }),
-    }));
-    const activeGroup = groups.find(g => g.company === vendorKey) || groups[0] || { company:'', vendor:'', phone:'', origin:'', tone:'var(--color-accent-2-500)', items:[] };
-    const vendor = {
-      company: activeGroup.company, vendor: activeGroup.vendor, phone: activeGroup.phone,
-      origin: activeGroup.origin, tone: activeGroup.tone, count: activeGroup.items.length,
-      logo: this.logoFor(activeGroup.company), hasLogo: !!this.logoFor(activeGroup.company), noLogo: !this.logoFor(activeGroup.company),
-      tel: 'tel:' + (activeGroup.phone || '').replace(/\s/g,''),
-    };
-
-    const visibleProducts = visible.map(decorate);
-    const detailProduct = decorate(products.find(p => p.id === detailId) || products[0] || {});
-    const detail = { ...detailProduct };
-
-    const userProductsJson = JSON.stringify(userProducts, null, 2);
-
-    return {
-      // nav
-      isDetail: page === 'detail',
-      t, dir: ar ? 'rtl' : 'ltr', lang: ar ? 'ar' : 'en', inputAlign: ar ? 'right' : 'left',
-      langLabel: ar ? 'English' : 'العربية',
-      toggleLang: () => { const l = ar ? 'en' : 'ar'; try { localStorage.setItem('algae.market.lang', l); } catch (e) {} this.setState({ lang: l }); },
-      isVendors: page === 'vendors',
-      isVendor: page === 'vendor',
-      vendorList,
-      vendor,
-      vendorProducts: [...activeGroup.items].sort((a, b) => (a.price_amount == null || a.price_amount === '' ? Infinity : +a.price_amount) - (b.price_amount == null || b.price_amount === '' ? Infinity : +b.price_amount)).map(decorate),
-      goVendors: () => { this.setState({ page: 'vendors', vendorKey: null }); window.scrollTo(0,0); },
-      vendorsCurrent: (page === 'vendors' || page === 'vendor') ? 'page' : 'false',
-      isAdmin: page === 'admin' && adminUnlocked,
-      isLogin: page === 'admin' && !adminUnlocked,
-      isAdminUnlocked: adminUnlocked,
-      goMarket: () => { this.setState({ page: 'vendors', detailId: null, vendorKey: null }); window.scrollTo(0,0); },
-      goAdmin:  () => this.setState({ page: 'admin', savedFlash: false, loginError: false }),
-      adminCurrent:  page === 'admin'  ? 'page' : 'false',
-      loginError,
-      onLogin: (e) => {
-        e.preventDefault();
-        const pw = e.target.password.value;
-        crypto.subtle.digest('SHA-256', new TextEncoder().encode(pw)).then(buf => {
-          const h = [...new Uint8Array(buf)].map(x => x.toString(16).padStart(2, '0')).join('');
-          if (h === this.ADMIN_HASH) {
-            try { sessionStorage.setItem('algae.market.admin', '1'); } catch(e){}
-            this.setState({ adminUnlocked: true, loginError: false });
-          } else {
-            this.setState({ loginError: true });
-          }
-        });
-      },
-      onLogout: () => {
-        try { sessionStorage.removeItem('algae.market.admin'); } catch(e){}
-        this.setState({ adminUnlocked: false, page: 'vendors' });
-      },
-
-      // marketplace
-      categories: categoryChips,
-      visibleProducts,
-      hasProducts: visible.length > 0,
-      noProducts: visible.length === 0,
-      vendorCount: new Set(products.map(p => p.company)).size,
-      productCount: products.length,
-
-      // detail
-      detail,
-
-      // admin
-      savedFlash,
-      notSaved: !savedFlash,
-      hasUserProducts: userProducts.length > 0,
-      userProductsJson,
-      copyLabel: copied ? (ar ? '✓ تم النسخ' : '✓ Copied') : (ar ? 'نسخ JSON' : 'Copy JSON'),
-      onCopyJson: () => {
-        try {
-          navigator.clipboard.writeText(userProductsJson);
-          this.setState({ copied: true });
-          setTimeout(() => this.setState({ copied: false }), 1600);
-        } catch(e) {}
-      },
-      onClearProducts: async () => {
-        const c = this.supabase;
-        if (c) {
-          if (!confirm((ar ? 'حذف كل المنتجات من قاعدة البيانات؟ لا يمكن التراجع عن ذلك.' : 'Delete ALL listings from the database? This cannot be undone.'))) return;
-          await c.from('products').delete().neq('id', '');
-          await this.fetchProducts();
-        } else {
-          try { localStorage.removeItem('algae.market.products'); } catch(e) {}
-          this.setState({ userProducts: [] });
-        }
-      },
-      isConfigured: !!this.supabase,
-      notConfigured: !this.supabase,
-      saveHint: this.supabase ? (ar ? 'يُنشر على Supabase — يظهر لكل الزوار فورًا.' : 'Publishes to Supabase — visible to every visitor immediately.') : (ar ? 'يُحفظ في هذا المتصفح فقط (لا يوجد اتصال بقاعدة البيانات).' : 'Saved in this browser only (no database connected).'),
-      remoteError: this.state.remoteError,
-      hasRemoteError: !!this.state.remoteError,
-      // vendor mode
-      newVendorMode: this.state.vendorMode === 'new',
-      existingMode: this.state.vendorMode === 'existing' && groups.length > 0,
-      onPickNew: () => this.setState({ vendorMode: 'new', formError: '', savedFlash: false }),
-      onPickExisting: () => this.setState({ vendorMode: 'existing', formError: '', savedFlash: false, selectedVendor: this.state.selectedVendor || (groups[0] && groups[0].company) || '' }),
-      selectedVendor: this.state.selectedVendor || (groups[0] && groups[0].company) || '',
-      onSelectVendor: (e) => this.setState({ selectedVendor: e.target.value }),
-      vendorOptions: groups.map(g => ({ company: g.company, label: g.company + ' — ' + g.vendor })),
-
-      // product rows
-      productRows: this.state.rows.map((r, i) => ({
-        ...r, num: i + 1, removable: this.state.rows.length > 1,
-        onRemove: () => this.setState(s => ({ rows: s.rows.filter((_, k) => k !== i) })),
-        setName: (e) => this.setRow(i, { name: e.target.value }),
-        setCategory: (e) => this.setRow(i, { category: e.target.value }),
-        setPriceAmount: (e) => this.setRow(i, { price_amount: e.target.value }),
-        setPriceCurrency: (e) => this.setRow(i, { price_currency: e.target.value }),
-        setPricePerAmount: (e) => this.setRow(i, { price_per_amount: e.target.value }),
-        setPricePerUnit: (e) => this.setRow(i, { price_per_unit: e.target.value }),
-        setPriceNote: (e) => this.setRow(i, { price_note: e.target.value }),
-        setImage: (e) => this.setRow(i, { image: e.target.value }),
-      })),
-      categoryOptions: [...new Set([...products.map(p => p.category).filter(Boolean), 'بودرة', 'مستخلص', 'كتلة حيوية طازجة', 'أقراص وكبسولات', 'سائل'])],
-      onAddRow: () => this.setState(s => ({ rows: [...s.rows, this.blankRow()], savedFlash: false })),
-      formError: this.state.formError,
-      submitLabel: this.state.rows.length > 1 ? (ar ? `نشر ${this.state.rows.length} منتجات ←` : `Publish ${this.state.rows.length} products →`) : (ar ? 'نشر ←' : 'Publish →'),
-
-      onSubmit: async (e) => {
-        e.preventDefault();
-        const f = e.target;
-        const mode = this.state.vendorMode;
-        let v;
-        if (mode === 'existing' && groups.length) {
-          const key = this.state.selectedVendor || groups[0].company;
-          const g = groups.find(x => x.company === key) || groups[0];
-          v = { company: g.company, vendor: g.vendor, phone: g.phone, origin: g.origin };
-        } else {
-          v = {
-            company: (f.company?.value || '').trim(),
-            vendor: (f.vendorName?.value || '').trim(),
-            phone: (f.phone?.value || '').trim(),
-            origin: (f.origin?.value || '').trim(),
-          };
-          if (!v.company || !v.vendor || !v.phone || !v.origin) {
-            this.setState({ formError: (ar ? 'املأ بيانات المورد الأربعة كاملة.' : 'Fill in all four vendor fields.') }); return;
-          }
-        }
-        const rows = this.state.rows.filter(r => r.name.trim() && String(r.price_amount).trim());
-        if (!rows.length) { this.setState({ formError: (ar ? 'أضف منتجًا واحدًا على الأقل باسم وسعر.' : 'Add at least one product with a name and a price.') }); return; }
-
-        const tones = ['var(--color-accent-2-500)','var(--color-accent-500)','var(--color-accent-2-600)','var(--color-accent-400)'];
-        const recs = rows.map((r, i) => ({
-          id: 'u' + Date.now() + '-' + i,
-          name: r.name.trim(),
-          category: (r.category || '').trim(),
-          price_amount: parseFloat(r.price_amount) || null,
-          price_currency: r.price_currency || 'EGP',
-          price_per_amount: r.price_per_amount ? parseFloat(r.price_per_amount) : null,
-          price_per_unit: r.price_per_unit || null,
-          price_note: (r.price_note || '').trim() || null,
-          image: this.normalizeImage(r.image),
-          vendor: v.vendor, company: v.company, phone: v.phone, origin: v.origin,
-          tone: tones[i % tones.length],
-        }));
-
-        const c = this.supabase;
-        if (c) {
-          const { error } = await c.from('products').insert(recs);
-          if (error) { this.setState({ remoteError: error.message }); return; }
-          await this.fetchProducts();
-        } else {
-          const next = [...recs, ...userProducts];
-          try { localStorage.setItem('algae.market.products', JSON.stringify(next)); } catch (e) {}
-          this.setState({ userProducts: next });
-        }
-        this.setState({ savedFlash: true, formError: '', rows: [this.blankRow()], selectedVendor: v.company });
-        if (f.company) f.company.value = '';
-        if (f.vendorName) f.vendorName.value = '';
-        if (f.phone) f.phone.value = '';
-        if (f.origin) f.origin.value = '';
-      },
-
-      // modal
-      modalOpen: !!modal,
-      closeModal: () => this.setState({ modal: null }),
-      stopProp: (e) => e.stopPropagation(),
-      modalVendor: modal?.vendor || '',
-      modalCompany: modal?.company || '',
-      modalPhone: modal?.phone || '',
-      modalTel: modal ? 'tel:' + (modal.phone||'').replace(/\s/g,'') : '#',
-    };
-  }
+<header><div class="w"><a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span dir="ltr">algae.market</span></a><button class="lang" id="lang" type="button">English</button></div></header>
+<main><div class="w">
+<div id="note" role="status" hidden></div>
+<section id="login" class="box" style="padding-block:34px" hidden><form id="fl"><div><h1 style="font-size:32px" data-t="in">تسجيل الدخول</h1><p class="hint" data-t="inp">هذه الصفحة لصاحب المتجر فقط.</p></div>
+<label><span data-t="email">البريد الإلكتروني</span><input id="em" type="email" dir="ltr" autocomplete="username" required></label><label><span data-t="pass">كلمة المرور</span><input id="pw" type="password" dir="ltr" autocomplete="current-password" required></label><button class="btn a" data-t="go">دخول</button></form></section>
+<div id="home" hidden><div class="bar"><h1 data-t="title">منتجاتي</h1><button class="btn a" id="add" type="button" data-t="add">أضف منتجًا</button><a class="btn o" href="index.html" target="_blank" data-t="shop">افتح المتجر</a><button class="btn o" id="out" type="button" data-t="out">خروج</button></div><ul id="list"></ul></div>
+<form id="fp" class="box" novalidate hidden><h1 id="ft"></h1>
+<div class="f"><span data-t="pic">صورة المنتج</span><label class="pic"><img id="pv" alt=""><input id="file" type="file" accept="image/*"><span class="btn o s" data-t="choose">اختر صورة</span></label></div>
+<div class="two"><label><span data-t="nar">الاسم بالعربية</span><input id="nar" dir="rtl"></label><label><span data-t="nen">الاسم بالإنجليزية</span><input id="nen" dir="ltr"></label></div>
+<label><span data-t="type">النوع</span><select id="cat"></select></label>
+<fieldset><legend data-t="sizes">العبوات والأسعار</legend><p class="hint" data-t="szp">اكتب كل عبوة في سطر: الكمية، الوحدة، السعر بالجنيه.</p><div id="rows"></div><button class="btn o s" id="more" type="button" data-t="more">أضف عبوة</button></fieldset>
+<details><summary data-t="seller">بيانات البائع</summary><div class="two"><label><span data-t="co">الشركة</span><input id="co"></label><label><span data-t="tel">رقم واتساب</span><input id="tel" dir="ltr" inputmode="tel"></label></div></details>
+<div class="bar" style="margin:0"><button class="btn a" id="save" data-t="save">احفظ وانشر</button><button class="btn o" id="cancel" type="button" data-t="cancel">إلغاء</button></div></form>
+</div></main>
+<script>
+{
+const API='https://xurabhlobkoagwnqnyey.supabase.co',KEY='sb_publishable_DF0ICPjgpjzBZozw9syGiQ_SKwnxxJd',BUCKET='product-pictures',ST='algae.market.owner';
+const EN={"title": "My products", "in": "Sign in", "inp": "This page is for the shop owner only.", "email": "Email", "pass": "Password", "go": "Sign in", "out": "Sign out", "shop": "Open the shop", "add": "Add a product", "pic": "Product picture", "choose": "Choose a picture", "nar": "Name in Arabic", "nen": "Name in English", "type": "Type", "sizes": "Pack sizes and prices", "szp": "One line for each pack: amount, unit, price in EGP.", "more": "Add a pack size", "seller": "Seller details", "co": "Company", "tel": "WhatsApp number", "save": "Save and publish", "cancel": "Cancel"},M={"new": ["منتج جديد", "New product"], "edit": ["تعديل", "Edit"], "hide": ["أخفِ من المتجر", "Hide from the shop"], "showb": ["أظهر في المتجر", "Show in the shop"], "hid": ["مخفي", "Hidden"], "del": ["احذف", "Delete"], "sure": ["حذف هذا المنتج نهائيًا؟ لا يمكن التراجع. الإخفاء يبقيه محفوظًا.", "Delete this product for good? You cannot undo this. Hiding keeps it saved."], "saved": ["تم الحفظ. المنتج ظاهر الآن في المتجر.", "Saved. The product is in the shop now."], "savedh": ["تم الحفظ. المنتج ما زال مخفيًا.", "Saved. The product is still hidden."], "done": ["تم.", "Done."], "bad": ["البريد أو كلمة المرور غير صحيحة.", "The email or password is wrong."], "net": ["تعذر الاتصال. تأكد من الإنترنت وحاول مرة أخرى.", "Could not connect. Check your internet and try again."], "deny": ["هذا الحساب لا يملك صلاحية تعديل المتجر.", "This account is not allowed to change the shop."], "setup": ["الإعداد في Supabase لم يكتمل بعد، لذلك الحفظ متوقف.", "The setup in Supabase is not finished yet, so saving is off."], "needn": ["اكتب اسم المنتج بالعربية.", "Write the product name in Arabic."], "needs": ["أضف عبوة واحدة على الأقل، واكتب الكمية والسعر في كل سطر.", "Add at least one pack size, with an amount and a price on every line."], "needt": ["اكتب رقم واتساب صحيحًا.", "Write a valid WhatsApp number."], "badp": ["تعذر فتح هذه الصورة. جرّب صورة JPG أو PNG.", "This picture could not be opened. Try a JPG or PNG picture."], "busy": ["جارٍ الحفظ...", "Saving..."], "again": ["انتهت الجلسة. سجّل الدخول مرة أخرى.", "Your session ended. Please sign in again."], "amt": ["الكمية", "Amount"], "unit": ["الوحدة", "Unit"], "price": ["السعر", "Price"], "rm": ["احذف العبوة", "Remove this pack size"], "none": ["لا توجد منتجات بعد.", "No products yet."], "dup": ["يوجد منتج بهذا الاسم. افتحه واضغط تعديل.", "A product with this name already exists. Edit that one instead."]};
+const CATS=[['بودرة','Powder'],['مستخلص','Extract'],['كتلة حيوية طازجة','Fresh biomass'],['أقراص وكبسولات','Tablets and capsules'],['سائل','Liquid']],UN=[['g','جم','g'],['kg','كجم','kg'],['ml','مل','ml'],['L','لتر','L'],['capsule','كبسولة','capsules'],['tablet','قرص','tablets']];
+const $=i=>document.getElementById(i),x=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),clean=s=>String(s??'').trim();
+const els=[...document.querySelectorAll('[data-t]')],AR={};els.forEach(e=>AR[e.dataset.t]=e.textContent);
+let l=0,ses=null,G=[],ready=false,cur=null,blob=null,note=null;const m=k=>M[k][l];
+const say=(k,bad)=>{note=k?[k,bad]:null;$('note').hidden=!k;$('note').className=bad?'bad':'';$('note').textContent=k?m(k):''};
+const store=s=>{ses=s;try{s?localStorage.setItem(ST,JSON.stringify(s)):localStorage.removeItem(ST)}catch(e){}};
+const fail=k=>Object.assign(new Error(k),{k});
+const auth=async(type,body)=>{let r;try{r=await fetch(API+'/auth/v1/token?grant_type='+type,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(body)})}catch(e){throw fail('net')}
+if(!r.ok)throw fail(r.status>=500||r.status===429?'net':type==='password'?'bad':'again');const d=await r.json();store({t:d.access_token,r:d.refresh_token,e:Date.now()+d.expires_in*1000})};
+const call=async(path,o={})=>{if(ses.e<Date.now()+60000)await auth('refresh_token',{refresh_token:ses.r});let r;try{r=await fetch(API+path,{...o,headers:{apikey:KEY,Authorization:'Bearer '+ses.t,...o.headers}})}catch(e){throw fail('net')}
+if(r.status===401)throw fail('again');if(!r.ok)throw fail(r.status===403||r.status===400&&path.startsWith('/storage')?'deny':'net');return r.status===204?null:r.json()};
+// The database answers with the rows it really changed, so an empty answer means the change was refused.
+const write=async(method,q,body)=>{const d=await call('/rest/v1/products'+q,{method,headers:{'Content-Type':'application/json',Prefer:'return=representation'},body:body&&JSON.stringify(body)});if(!d.length)throw fail('deny');return d};
+const ids=g=>'?id=in.('+encodeURIComponent(g.map(r=>'"'+r.id+'"').join(','))+')';
+const co=s=>/^(ايكيوبد|ايكيوب|ecubed|إي كيوبد)$/i.test(clean(s))?'إي كيوبد':clean(s);
+const pic=u=>/^(https:\/\/|assets\/)/.test(clean(u))?clean(u):'';
+const load=async()=>{const d=await call('/rest/v1/products?select=*');ready=d.length?'hidden'in d[0]:true;const g=new Map;for(const r of d){const k=clean(r.name)+'|'+co(r.company);g.has(k)?g.get(k).push(r):g.set(k,[r])}G=[...g.values()];G.forEach(a=>a.sort((p,q)=>p.price_amount-q.price_amount));list();if(!ready)say('setup',1)};
+const unit=u=>(UN.find(q=>q[0]===u)||[0,u,u])[l+1],num=n=>Number(n).toLocaleString('en-US');
+const list=()=>{$('list').innerHTML=G.map((g,i)=>{const r=g[0],h=g.every(q=>q.hidden),p=pic(g.map(q=>q.image).find(Boolean));return `<li class="box">${p?`<img class="${h?'off':''}" src="${x(p)}" alt="">`:'<div class="ph"></div>'}<div><h2>${x(l&&clean(r.name_en)||clean(r.name))}${h?`<small>${m('hid')}</small>`:''}</h2><p class="hint">${g.map(q=>`${num(q.price_per_amount)} ${x(unit(q.price_per_unit))}: ${num(q.price_amount)} ${l?'EGP':'ج.م'}`).join(l?', ':'، ')}</p></div><div class="acts"><button class="btn o s" data-a="edit" data-i="${i}">${m('edit')}</button><button class="btn o s" data-a="hide" data-i="${i}">${m(h?'showb':'hide')}</button><button class="btn o s x" data-a="del" data-i="${i}">${m('del')}</button></div></li>`}).join('')||`<li class="hint">${m('none')}</li>`};
+const view=v=>{$('login').hidden=v!=='login';$('home').hidden=v!=='home';$('fp').hidden=v!=='form';scrollTo(0,0)};
+const oops=e=>{say(e.k||'net',1);if(e.k==='again'){store(null);view('login')}};
+const row=(r={})=>{const d=document.createElement('div');d.className='row';d._id=r.id;d.innerHTML=`<input inputmode="decimal" dir="ltr" value="${x(r.price_per_amount)}"><select>${UN.map(u=>`<option value="${u[0]}"${u[0]===(r.price_per_unit||'g')?' selected':''}></option>`).join('')}</select><input inputmode="decimal" dir="ltr" value="${x(r.price_amount)}"><button type="button">×</button>`;$('rows').append(d)};
+const words=()=>{const h=document.documentElement;h.lang=l?'en':'ar';h.dir=l?'ltr':'rtl';els.forEach(e=>e.textContent=(l?EN:AR)[e.dataset.t]);$('lang').textContent=l?'العربية':'English';if(note)$('note').textContent=m(note[0]);
+$('ft').textContent=m(cur?'edit':'new');const c=$('cat').value;$('cat').innerHTML=CATS.map(q=>`<option value="${q[0]}">${q[l]}</option>`).join('');if(c)$('cat').value=c;
+document.querySelectorAll('.row').forEach(d=>{const[a,u,p,b]=d.children;a.placeholder=m('amt');a.ariaLabel=m('amt');u.ariaLabel=m('unit');p.placeholder=m('price');p.ariaLabel=m('price');b.ariaLabel=m('rm');[...u.options].forEach((o,i)=>o.textContent=UN[i][l+1])});if(ses)list()};
+const open=g=>{cur=g;blob=null;const r=g?g[0]:{};$('file').value='';$('pv').src=pic(g&&g.map(q=>q.image).find(Boolean))||'assets/logo.svg';$('nar').value=clean(r.name);$('nen').value=clean(r.name_en);const c=clean(r.category).replace('بودره','بودرة')||'بودرة';if(!CATS.some(q=>q[0]===c))CATS.push([c,c]);words();$('cat').value=c;$('co').value=g?co(r.company):'إي كيوبد';$('tel').value=g?clean(r.phone).replace(/[^\d+]/g,''):'01070185284';$('rows').innerHTML='';(g||[{}]).forEach(row);words();say();view('form')};
+const val=s=>{const n=Number(clean(s).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace('٫','.').replace(/[,٬]/g,''));return n>0?n:0};
+// Pictures are made smaller in the browser before they are sent.
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const b=await createImageBitmap(f),k=Math.min(1,1400/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;const q=c.getContext('2d');q.fillStyle='#fff';q.fillRect(0,0,c.width,c.height);q.drawImage(b,0,0,c.width,c.height);blob=await new Promise(r=>c.toBlob(r,'image/jpeg',.86));$('pv').src=URL.createObjectURL(blob);say()}catch(_){say('badp',1)}};
+$('fp').onsubmit=async e=>{e.preventDefault();if(!ready)return say('setup',1);
+const name=clean($('nar').value),rows=[...$('rows').children].map(d=>({id:d._id,price_per_amount:val(d.children[0].value),price_per_unit:d.children[1].value,price_amount:val(d.children[2].value),raw:d.children[0].value+d.children[2].value})).filter(r=>r.id||clean(r.raw)),phone=clean($('tel').value),company=co($('co').value)||'إي كيوبد';
+if(!name)return say('needn',1);if(!rows.length||rows.some(r=>!r.price_amount||!r.price_per_amount))return say('needs',1);if(phone.replace(/\D/g,'').length<10)return say('needt',1);
+if(G.some(g=>g!==cur&&clean(g[0].name)===name&&co(g[0].company)===company))return say('dup',1);
+const b=$('save');b.disabled=true;say('busy');try{
+let image=cur?cur.map(q=>q.image).find(Boolean)||null:null;
+if(blob){const f=Date.now()+'.jpg';await call('/storage/v1/object/'+BUCKET+'/'+f,{method:'POST',headers:{'Content-Type':'image/jpeg'},body:blob});image=API+'/storage/v1/object/public/'+BUCKET+'/'+f}
+const o=cur?cur[0]:{},hidden=!!cur&&cur.every(q=>q.hidden),base={name,name_en:clean($('nen').value)||null,category:$('cat').value,company,vendor:cur?o.vendor:company,phone,origin:o.origin||'مصر',price_currency:'EGP',price_note:cur?o.price_note:'زائد مصاريف الشحن',image,hidden};
+const mk=r=>({...base,price_per_amount:r.price_per_amount,price_per_unit:r.price_per_unit,price_amount:r.price_amount});
+for(const r of rows.filter(r=>r.id))await write('PATCH',ids([r]),mk(r));
+const add=rows.filter(r=>!r.id).map((r,i)=>({id:'u'+Date.now()+'-'+i,...mk(r),tone:o.tone||'var(--color-accent-500)'}));if(add.length)await write('POST','',add);
+const gone=(cur||[]).filter(q=>!rows.some(r=>r.id===q.id));if(gone.length)await write('DELETE',ids(gone));
+await load();say(hidden?'savedh':'saved');view('home')}catch(e){oops(e)}b.disabled=false};
+$('rows').onclick=e=>{if(e.target.tagName==='BUTTON')e.target.parentNode.remove()};
+$('more').onclick=()=>{row();words();$('rows').lastChild.firstChild.focus()};
+$('add').onclick=()=>ready?open(null):say('setup',1);$('cancel').onclick=()=>{say();view('home')};
+$('list').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const g=G[b.dataset.i],a=b.dataset.a;if(!ready)return say('setup',1);if(a==='edit')return open(g);if(a==='del'&&!confirm(m('sure')))return;b.disabled=true;
+try{a==='del'?await write('DELETE',ids(g)):await write('PATCH',ids(g),{hidden:!g.every(q=>q.hidden)});await load();say('done')}catch(e){oops(e);b.disabled=false}};
+$('fl').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button');b.disabled=true;say();try{await auth('password',{email:clean($('em').value),password:$('pw').value});$('pw').value='';await load();view('home')}catch(e){oops(e)}b.disabled=false};
+$('out').onclick=()=>{fetch(API+'/auth/v1/logout',{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+ses.t}}).catch(()=>{});store(null);G=[];say();view('login')};
+$('lang').onclick=()=>{l=1-l;try{localStorage.setItem('algae.market.lang',l?'en':'ar')}catch(e){}words()};
+try{l=localStorage.getItem('algae.market.lang')==='en'?1:0;ses=JSON.parse(localStorage.getItem(ST))}catch(e){}
+words();if(ses)load().then(()=>view('home')).catch(e=>{oops(e);if(ses)view('home')});else view('login');
 }
 </script>
 </body>
